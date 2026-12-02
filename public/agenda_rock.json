@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T17:39:18.520Z",
-  "week_start": "2026-11-29",
+  "updated_at": "2026-12-02T06:48:53.062Z",
+  "week_start": "2026-12-01",
   "model": "gemini-2.5-flash",
   "venues": [
     {
@@ -8,7 +8,41 @@
       "ig": "https://www.instagram.com/wearebastardspub/",
       "bairro": "Água Verde",
       "cat": "Gourmet",
-      "events": {}
+      "events": {
+        "2026-12-01": [
+          {
+            "name": "Rusty Cage Duo",
+            "time": "20:20:00.000Z",
+            "description": null
+          }
+        ],
+        "2026-12-02": [
+          {
+            "name": "Banda U2 Cover Cwb",
+            "time": "20:20:00.000Z",
+            "description": null
+          },
+          {
+            "name": "U2 Cover - Bastards Tracks",
+            "time": "20:20:00.000Z",
+            "description": null
+          }
+        ],
+        "2026-12-03": [
+          {
+            "name": "Boulevard Trio",
+            "time": "20:20:00.000Z",
+            "description": null
+          }
+        ],
+        "2026-12-05": [
+          {
+            "name": "Os Caras Do Cbjr",
+            "time": "21:30:00.000Z",
+            "description": null
+          }
+        ]
+      }
     },
     {
       "nome": "Cross Roads",
@@ -22,7 +56,55 @@
       "ig": "https://www.instagram.com/hrccuritiba/",
       "bairro": "Batel",
       "cat": "Gourmet",
-      "events": {}
+      "events": {
+        "2026-12-01": [
+          {
+            "name": "Asgard (Pop Rock)",
+            "time": "19:30:00-03:00",
+            "description": null
+          }
+        ],
+        "2026-12-02": [
+          {
+            "name": "Asgard (Pop Rock)",
+            "time": "19:30:00-03:00",
+            "description": null
+          }
+        ],
+        "2026-12-03": [
+          {
+            "name": "Elvis Rock Band (Rock Clássico)",
+            "time": "19:30:00-03:00",
+            "description": null
+          }
+        ],
+        "2026-12-04": [
+          {
+            "name": "Kilohertz Trio (Pop Rock)",
+            "time": "19:30:00-03:00",
+            "description": null
+          }
+        ],
+        "2026-12-05": [
+          {
+            "name": "Válvula a Vapor (Pop Rock)",
+            "time": "19:30:00-03:00",
+            "description": null
+          }
+        ],
+        "2026-12-06": [
+          {
+            "name": "Rodrigo Castelani (Rock)",
+            "time": "12:30:00-03:00",
+            "description": null
+          },
+          {
+            "name": "Code Fire: Jingle Rock",
+            "time": "19:30:00-03:00",
+            "description": null
+          }
+        ]
+      }
     },
     {
       "nome": "Sheridans",
@@ -37,10 +119,50 @@
       "bairro": "Bom Retiro",
       "cat": "Gourmet",
       "events": {
-        "2026-11-29": [
+        "2026-12-01": [
           {
-            "name": "Dose In Blues Duo",
-            "time": "16:00:00Z",
+            "name": "Gui Vianna",
+            "time": "19:30:00.000Z",
+            "description": null
+          }
+        ],
+        "2026-12-02": [
+          {
+            "name": "Fire Duo",
+            "time": "19:30:00.000Z",
+            "description": null
+          }
+        ],
+        "2026-12-03": [
+          {
+            "name": "Ochtop Trio",
+            "time": "19:30:00.000Z",
+            "description": null
+          }
+        ],
+        "2026-12-04": [
+          {
+            "name": "Banda Anacrônica",
+            "time": "20:00:00.000Z",
+            "description": null
+          }
+        ],
+        "2026-12-05": [
+          {
+            "name": "Lenhadores Duo",
+            "time": "16:00:00.000Z",
+            "description": null
+          },
+          {
+            "name": "Two And A Half Band",
+            "time": "20:00:00.000Z",
+            "description": null
+          }
+        ],
+        "2026-12-06": [
+          {
+            "name": "Brazuca Trio",
+            "time": "16:00:00.000Z",
             "description": null
           }
         ]
@@ -58,15 +180,7 @@
       "ig": "https://www.instagram.com/rockpizzaroll.bar/",
       "bairro": "Rebouças",
       "cat": "Gourmet",
-      "events": {
-        "2026-11-29": [
-          {
-            "name": "Banda Rock N Roll All Stars",
-            "time": "19:00:00Z",
-            "description": null
-          }
-        ]
-      }
+      "events": {}
     },
     {
       "nome": "Distrito 1340",
@@ -115,7 +229,22 @@
       "ig": "https://www.instagram.com/jokerspub/",
       "bairro": "Centro",
       "cat": "Gourmet",
-      "events": {}
+      "events": {
+        "2026-12-01": [
+          {
+            "name": "Terça Celta com Hybrazil",
+            "time": null,
+            "description": null
+          }
+        ],
+        "2026-12-03": [
+          {
+            "name": "Almost Unplugged + Backstage Tributos",
+            "time": null,
+            "description": null
+          }
+        ]
+      }
     },
     {
       "nome": "Tork n' Roll",
@@ -137,7 +266,22 @@
       "ig": "https://www.instagram.com/bloodrockbar/",
       "bairro": "São Francisco",
       "cat": "Palco e Show",
-      "events": {}
+      "events": {
+        "2026-12-04": [
+          {
+            "name": "Festa Grunge Scream",
+            "time": "21:30:00.000Z",
+            "description": null
+          }
+        ],
+        "2026-12-05": [
+          {
+            "name": "New Metal Infection",
+            "time": "21:30:00-03:00",
+            "description": null
+          }
+        ]
+      }
     },
     {
       "nome": "Seb's Rock Bar",
