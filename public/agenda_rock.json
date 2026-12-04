@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T06:48:53.062Z",
-  "week_start": "2026-12-01",
+  "updated_at": "2026-12-04T07:07:01.066Z",
+  "week_start": "2026-12-03",
   "model": "gemini-2.5-flash",
   "venues": [
     {
@@ -9,25 +9,6 @@
       "bairro": "Água Verde",
       "cat": "Gourmet",
       "events": {
-        "2026-12-01": [
-          {
-            "name": "Rusty Cage Duo",
-            "time": "20:20:00.000Z",
-            "description": null
-          }
-        ],
-        "2026-12-02": [
-          {
-            "name": "Banda U2 Cover Cwb",
-            "time": "20:20:00.000Z",
-            "description": null
-          },
-          {
-            "name": "U2 Cover - Bastards Tracks",
-            "time": "20:20:00.000Z",
-            "description": null
-          }
-        ],
         "2026-12-03": [
           {
             "name": "Boulevard Trio",
@@ -57,20 +38,6 @@
       "bairro": "Batel",
       "cat": "Gourmet",
       "events": {
-        "2026-12-01": [
-          {
-            "name": "Asgard (Pop Rock)",
-            "time": "19:30:00-03:00",
-            "description": null
-          }
-        ],
-        "2026-12-02": [
-          {
-            "name": "Asgard (Pop Rock)",
-            "time": "19:30:00-03:00",
-            "description": null
-          }
-        ],
         "2026-12-03": [
           {
             "name": "Elvis Rock Band (Rock Clássico)",
@@ -119,20 +86,6 @@
       "bairro": "Bom Retiro",
       "cat": "Gourmet",
       "events": {
-        "2026-12-01": [
-          {
-            "name": "Gui Vianna",
-            "time": "19:30:00.000Z",
-            "description": null
-          }
-        ],
-        "2026-12-02": [
-          {
-            "name": "Fire Duo",
-            "time": "19:30:00.000Z",
-            "description": null
-          }
-        ],
         "2026-12-03": [
           {
             "name": "Ochtop Trio",
@@ -191,6 +144,37 @@
         "2026-12-05": [
           {
             "name": "Texas Day",
+            "time": "12:00:00-03:00",
+            "description": null
+          },
+          {
+            "name": "Texas Day - Marcela Juk, Texas Gig, Jack Vermouth, 3oitão Canela Seca, Crimson B",
+            "time": "12:00:00-03:00",
+            "description": null
+          }
+        ],
+        "2026-12-03": [
+          {
+            "name": "Open da Mulherada, Adriano Antunes, Radiophonics e Syd Vinicius",
+            "time": null,
+            "description": null
+          }
+        ],
+        "2026-12-04": [
+          {
+            "name": "Thiago Filla e Firecracker",
+            "time": null,
+            "description": null
+          }
+        ],
+        "2026-12-06": [
+          {
+            "name": "Banda Freela",
+            "time": "21:00:00-03:00",
+            "description": null
+          },
+          {
+            "name": "Texas Day",
             "time": null,
             "description": null
           }
@@ -210,15 +194,10 @@
       "bairro": "Rebouças",
       "cat": "Gourmet",
       "events": {
-        "2026-12-05": [
+        "2026-12-06": [
           {
-            "name": "Música ao vivo",
+            "name": "Musica ao vivo",
             "time": null,
-            "description": null
-          },
-          {
-            "name": "Candyman Club, Minha Banda é uma Festa, Hus Cage, DJ Adriano",
-            "time": "15:00:00Z",
             "description": null
           }
         ]
@@ -230,13 +209,6 @@
       "bairro": "Centro",
       "cat": "Gourmet",
       "events": {
-        "2026-12-01": [
-          {
-            "name": "Terça Celta com Hybrazil",
-            "time": null,
-            "description": null
-          }
-        ],
         "2026-12-03": [
           {
             "name": "Almost Unplugged + Backstage Tributos",
@@ -254,8 +226,22 @@
       "events": {
         "2026-12-03": [
           {
-            "name": "Tork n' Roll",
-            "time": null,
+            "name": "Ruberducks e Rusty Cage",
+            "time": "19:00:00-03:00",
+            "description": null
+          }
+        ],
+        "2026-12-04": [
+          {
+            "name": "Nu Metal Experience e Meaple",
+            "time": "20:00:00-03:00",
+            "description": null
+          }
+        ],
+        "2026-12-05": [
+          {
+            "name": "Show Testament, Municipal Waste e Immolation",
+            "time": "18:00:00-03:00",
             "description": null
           }
         ]
@@ -289,17 +275,24 @@
       "bairro": "Boqueirão",
       "cat": "Palco e Show",
       "events": {
-        "2026-12-03": [
+        "2026-12-05": [
           {
-            "name": "Show com Boogie Night Trio",
+            "name": "Bob Maicon",
             "time": null,
+            "description": null
+          }
+        ],
+        "2026-12-06": [
+          {
+            "name": "Blindagem",
+            "time": "21:00:00.000Z",
             "description": null
           }
         ],
         "2026-12-04": [
           {
-            "name": "Show com a banda Acoustica e Jean Bersani Acústico",
-            "time": null,
+            "name": "Boogie Night e Willy Vox",
+            "time": "19:00:00-03:00",
             "description": null
           }
         ]
@@ -331,7 +324,41 @@
       "ig": "https://www.instagram.com/armazemgaragem/",
       "bairro": "Santo Inácio",
       "cat": "Raiz",
-      "events": {}
+      "events": {
+        "2026-12-03": [
+          {
+            "name": "Aventureiros do Flashback",
+            "time": "19:30:00.000Z",
+            "description": null
+          }
+        ],
+        "2026-12-04": [
+          {
+            "name": "Djambi",
+            "time": "21:00:00.000Z",
+            "description": null
+          },
+          {
+            "name": "Banda Djambi",
+            "time": "21:00:00-03:00",
+            "description": null
+          }
+        ],
+        "2026-12-05": [
+          {
+            "name": "In Concert Hits e Hawks",
+            "time": "18:30:00.000Z",
+            "description": null
+          }
+        ],
+        "2026-12-06": [
+          {
+            "name": "Escola de Música Fantástica 10 Anos e Flow Age",
+            "time": "14:00:00.000Z",
+            "description": null
+          }
+        ]
+      }
     },
     {
       "nome": "Old Jack",
@@ -345,36 +372,7 @@
       "ig": "https://www.instagram.com/theanimalspub/",
       "bairro": "Bacacheri",
       "cat": "Raiz",
-      "events": {
-        "2026-12-02": [
-          {
-            "name": "Acústico com Marcelo Bastos",
-            "time": null,
-            "description": null
-          }
-        ],
-        "2026-12-03": [
-          {
-            "name": "Banda Retrorock",
-            "time": null,
-            "description": null
-          }
-        ],
-        "2026-12-04": [
-          {
-            "name": "Banda V8",
-            "time": null,
-            "description": null
-          }
-        ],
-        "2026-12-05": [
-          {
-            "name": "Banda V8",
-            "time": null,
-            "description": null
-          }
-        ]
-      }
+      "events": {}
     },
     {
       "nome": "92 Graus",
