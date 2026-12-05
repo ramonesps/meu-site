@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T07:07:01.066Z",
-  "week_start": "2026-12-03",
+  "updated_at": "2026-12-05T18:00:54.180Z",
+  "week_start": "2026-12-05",
   "model": "gemini-2.5-flash",
   "venues": [
     {
@@ -8,22 +8,7 @@
       "ig": "https://www.instagram.com/wearebastardspub/",
       "bairro": "Água Verde",
       "cat": "Gourmet",
-      "events": {
-        "2026-12-03": [
-          {
-            "name": "Boulevard Trio",
-            "time": "20:20:00.000Z",
-            "description": null
-          }
-        ],
-        "2026-12-05": [
-          {
-            "name": "Os Caras Do Cbjr",
-            "time": "21:30:00.000Z",
-            "description": null
-          }
-        ]
-      }
+      "events": {}
     },
     {
       "nome": "Cross Roads",
@@ -38,21 +23,12 @@
       "bairro": "Batel",
       "cat": "Gourmet",
       "events": {
-        "2026-12-03": [
-          {
-            "name": "Elvis Rock Band (Rock Clássico)",
-            "time": "19:30:00-03:00",
-            "description": null
-          }
-        ],
-        "2026-12-04": [
-          {
-            "name": "Kilohertz Trio (Pop Rock)",
-            "time": "19:30:00-03:00",
-            "description": null
-          }
-        ],
         "2026-12-05": [
+          {
+            "name": "Johaine (Pop Rock)",
+            "time": "12:30:00-03:00",
+            "description": null
+          },
           {
             "name": "Válvula a Vapor (Pop Rock)",
             "time": "19:30:00-03:00",
@@ -86,36 +62,15 @@
       "bairro": "Bom Retiro",
       "cat": "Gourmet",
       "events": {
-        "2026-12-03": [
-          {
-            "name": "Ochtop Trio",
-            "time": "19:30:00.000Z",
-            "description": null
-          }
-        ],
-        "2026-12-04": [
-          {
-            "name": "Banda Anacrônica",
-            "time": "20:00:00.000Z",
-            "description": null
-          }
-        ],
         "2026-12-05": [
           {
             "name": "Lenhadores Duo",
-            "time": "16:00:00.000Z",
+            "time": "16:00:00-03:00",
             "description": null
           },
           {
             "name": "Two And A Half Band",
-            "time": "20:00:00.000Z",
-            "description": null
-          }
-        ],
-        "2026-12-06": [
-          {
-            "name": "Brazuca Trio",
-            "time": "16:00:00.000Z",
+            "time": "20:00:00-03:00",
             "description": null
           }
         ]
@@ -150,20 +105,6 @@
           {
             "name": "Texas Day - Marcela Juk, Texas Gig, Jack Vermouth, 3oitão Canela Seca, Crimson B",
             "time": "12:00:00-03:00",
-            "description": null
-          }
-        ],
-        "2026-12-03": [
-          {
-            "name": "Open da Mulherada, Adriano Antunes, Radiophonics e Syd Vinicius",
-            "time": null,
-            "description": null
-          }
-        ],
-        "2026-12-04": [
-          {
-            "name": "Thiago Filla e Firecracker",
-            "time": null,
             "description": null
           }
         ],
@@ -209,10 +150,29 @@
       "bairro": "Centro",
       "cat": "Gourmet",
       "events": {
-        "2026-12-03": [
+        "2026-12-06": [
           {
-            "name": "Almost Unplugged + Backstage Tributos",
+            "name": "Feijoada",
             "time": null,
+            "description": null
+          }
+        ],
+        "2026-12-09": [
+          {
+            "name": "Feijoada",
+            "time": "11:30:00-03:00",
+            "description": null
+          }
+        ],
+        "2026-12-05": [
+          {
+            "name": "Foo Fighters Experience e The Killers",
+            "time": "22:00:00.000Z",
+            "description": null
+          },
+          {
+            "name": "Foo Fighters Experience e The Killers (Syndics)",
+            "time": "22:00:00-03:00",
             "description": null
           }
         ]
@@ -224,20 +184,6 @@
       "bairro": "Rebouças",
       "cat": "Palco e Show",
       "events": {
-        "2026-12-03": [
-          {
-            "name": "Ruberducks e Rusty Cage",
-            "time": "19:00:00-03:00",
-            "description": null
-          }
-        ],
-        "2026-12-04": [
-          {
-            "name": "Nu Metal Experience e Meaple",
-            "time": "20:00:00-03:00",
-            "description": null
-          }
-        ],
         "2026-12-05": [
           {
             "name": "Show Testament, Municipal Waste e Immolation",
@@ -253,17 +199,22 @@
       "bairro": "São Francisco",
       "cat": "Palco e Show",
       "events": {
-        "2026-12-04": [
-          {
-            "name": "Festa Grunge Scream",
-            "time": "21:30:00.000Z",
-            "description": null
-          }
-        ],
         "2026-12-05": [
           {
             "name": "New Metal Infection",
             "time": "21:30:00-03:00",
+            "description": null
+          },
+          {
+            "name": "Festa Grunge Scream",
+            "time": null,
+            "description": null
+          }
+        ],
+        "2026-12-06": [
+          {
+            "name": "New Metal Infection",
+            "time": null,
             "description": null
           }
         ]
@@ -288,13 +239,6 @@
             "time": "21:00:00.000Z",
             "description": null
           }
-        ],
-        "2026-12-04": [
-          {
-            "name": "Boogie Night e Willy Vox",
-            "time": "19:00:00-03:00",
-            "description": null
-          }
         ]
       }
     },
@@ -317,7 +261,20 @@
       "ig": "https://www.instagram.com/clayhighway/",
       "bairro": "Capão Raso",
       "cat": "Raiz",
-      "events": {}
+      "events": {
+        "2026-12-05": [
+          {
+            "name": "Summer Eletrohits com DJ André Werneck",
+            "time": null,
+            "description": null
+          },
+          {
+            "name": "Summer Eletrohits - DJ André Werneck e DJ Murillo Mongelo",
+            "time": null,
+            "description": null
+          }
+        ]
+      }
     },
     {
       "nome": "Armazém Garage",
@@ -325,25 +282,6 @@
       "bairro": "Santo Inácio",
       "cat": "Raiz",
       "events": {
-        "2026-12-03": [
-          {
-            "name": "Aventureiros do Flashback",
-            "time": "19:30:00.000Z",
-            "description": null
-          }
-        ],
-        "2026-12-04": [
-          {
-            "name": "Djambi",
-            "time": "21:00:00.000Z",
-            "description": null
-          },
-          {
-            "name": "Banda Djambi",
-            "time": "21:00:00-03:00",
-            "description": null
-          }
-        ],
         "2026-12-05": [
           {
             "name": "In Concert Hits e Hawks",
@@ -365,7 +303,15 @@
       "ig": "https://www.instagram.com/oldjackgaragebar/",
       "bairro": "Novo Mundo",
       "cat": "Raiz",
-      "events": {}
+      "events": {
+        "2026-12-11": [
+          {
+            "name": "13 Anos Jack Vermouth",
+            "time": "20:00:00.000Z",
+            "description": null
+          }
+        ]
+      }
     },
     {
       "nome": "Animals Pub",
