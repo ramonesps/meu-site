@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T18:00:54.180Z",
-  "week_start": "2026-12-05",
+  "updated_at": "2026-12-07T22:46:37.792Z",
+  "week_start": "2026-12-07",
   "model": "gemini-2.5-flash",
   "venues": [
     {
@@ -15,39 +15,22 @@
       "ig": "https://www.instagram.com/barcrossroads/",
       "bairro": "Água Verde",
       "cat": "Gourmet",
-      "events": {}
+      "events": {
+        "2026-12-13": [
+          {
+            "name": "Thunderstruck de Natal",
+            "time": "15:00:00-03:00",
+            "description": null
+          }
+        ]
+      }
     },
     {
       "nome": "Hard Rock",
       "ig": "https://www.instagram.com/hrccuritiba/",
       "bairro": "Batel",
       "cat": "Gourmet",
-      "events": {
-        "2026-12-05": [
-          {
-            "name": "Johaine (Pop Rock)",
-            "time": "12:30:00-03:00",
-            "description": null
-          },
-          {
-            "name": "Válvula a Vapor (Pop Rock)",
-            "time": "19:30:00-03:00",
-            "description": null
-          }
-        ],
-        "2026-12-06": [
-          {
-            "name": "Rodrigo Castelani (Rock)",
-            "time": "12:30:00-03:00",
-            "description": null
-          },
-          {
-            "name": "Code Fire: Jingle Rock",
-            "time": "19:30:00-03:00",
-            "description": null
-          }
-        ]
-      }
+      "events": {}
     },
     {
       "nome": "Sheridans",
@@ -61,27 +44,22 @@
       "ig": "https://www.instagram.com/bardafabricabastards/",
       "bairro": "Bom Retiro",
       "cat": "Gourmet",
-      "events": {
-        "2026-12-05": [
-          {
-            "name": "Lenhadores Duo",
-            "time": "16:00:00-03:00",
-            "description": null
-          },
-          {
-            "name": "Two And A Half Band",
-            "time": "20:00:00-03:00",
-            "description": null
-          }
-        ]
-      }
+      "events": {}
     },
     {
       "nome": "Maniacs",
       "ig": "https://www.instagram.com/bardamaniacs/",
       "bairro": "Cabral",
       "cat": "Gourmet",
-      "events": {}
+      "events": {
+        "2026-12-13": [
+          {
+            "name": "10 Anos do Bar",
+            "time": "11:00:00.000Z",
+            "description": null
+          }
+        ]
+      }
     },
     {
       "nome": "Rock Pizza",
@@ -96,27 +74,36 @@
       "bairro": "Seminário",
       "cat": "Gourmet",
       "events": {
-        "2026-12-05": [
+        "2026-12-12": [
           {
-            "name": "Texas Day",
-            "time": "12:00:00-03:00",
+            "name": "MTV 2000 + Califórnia Fest",
+            "time": null,
             "description": null
           },
           {
-            "name": "Texas Day - Marcela Juk, Texas Gig, Jack Vermouth, 3oitão Canela Seca, Crimson B",
-            "time": "12:00:00-03:00",
+            "name": "Califórnia Fest + MTV 2000",
+            "time": "16:00:00-03:00",
             "description": null
           }
         ],
-        "2026-12-06": [
+        "2026-12-10": [
           {
-            "name": "Banda Freela",
+            "name": "Open da Mulherada e Música ao Vivo",
+            "time": "19:00:00-03:00",
+            "description": null
+          }
+        ],
+        "2026-12-11": [
+          {
+            "name": "Mystic Light Duo",
             "time": "21:00:00-03:00",
             "description": null
-          },
+          }
+        ],
+        "2026-12-13": [
           {
-            "name": "Texas Day",
-            "time": null,
+            "name": "Dominguera com DJ Rafael Trucker",
+            "time": "21:00:00-03:00",
             "description": null
           }
         ]
@@ -135,9 +122,9 @@
       "bairro": "Rebouças",
       "cat": "Gourmet",
       "events": {
-        "2026-12-06": [
+        "2026-12-12": [
           {
-            "name": "Musica ao vivo",
+            "name": "Música ao vivo",
             "time": null,
             "description": null
           }
@@ -150,29 +137,10 @@
       "bairro": "Centro",
       "cat": "Gourmet",
       "events": {
-        "2026-12-06": [
-          {
-            "name": "Feijoada",
-            "time": null,
-            "description": null
-          }
-        ],
         "2026-12-09": [
           {
             "name": "Feijoada",
             "time": "11:30:00-03:00",
-            "description": null
-          }
-        ],
-        "2026-12-05": [
-          {
-            "name": "Foo Fighters Experience e The Killers",
-            "time": "22:00:00.000Z",
-            "description": null
-          },
-          {
-            "name": "Foo Fighters Experience e The Killers (Syndics)",
-            "time": "22:00:00-03:00",
             "description": null
           }
         ]
@@ -183,42 +151,14 @@
       "ig": "https://www.instagram.com/torkandroll/",
       "bairro": "Rebouças",
       "cat": "Palco e Show",
-      "events": {
-        "2026-12-05": [
-          {
-            "name": "Show Testament, Municipal Waste e Immolation",
-            "time": "18:00:00-03:00",
-            "description": null
-          }
-        ]
-      }
+      "events": {}
     },
     {
       "nome": "Blood Rock",
       "ig": "https://www.instagram.com/bloodrockbar/",
       "bairro": "São Francisco",
       "cat": "Palco e Show",
-      "events": {
-        "2026-12-05": [
-          {
-            "name": "New Metal Infection",
-            "time": "21:30:00-03:00",
-            "description": null
-          },
-          {
-            "name": "Festa Grunge Scream",
-            "time": null,
-            "description": null
-          }
-        ],
-        "2026-12-06": [
-          {
-            "name": "New Metal Infection",
-            "time": null,
-            "description": null
-          }
-        ]
-      }
+      "events": {}
     },
     {
       "nome": "Seb's Rock Bar",
@@ -226,17 +166,24 @@
       "bairro": "Boqueirão",
       "cat": "Palco e Show",
       "events": {
-        "2026-12-05": [
+        "2026-12-11": [
           {
-            "name": "Bob Maicon",
-            "time": null,
+            "name": "Banda Club Soda e Open Food",
+            "time": "19:00:00.000Z",
             "description": null
           }
         ],
-        "2026-12-06": [
+        "2026-12-10": [
           {
-            "name": "Blindagem",
-            "time": "21:00:00.000Z",
+            "name": "Coração Pirata Roupa Nova Cover",
+            "time": "19:00:00-03:00",
+            "description": null
+          }
+        ],
+        "2026-12-12": [
+          {
+            "name": "Os Embalos de Sebaldo a Noite",
+            "time": "19:00:00-03:00",
             "description": null
           }
         ]
@@ -254,49 +201,29 @@
       "ig": "https://www.instagram.com/resistenciarock/",
       "bairro": "Bairro Alto",
       "cat": "Raiz",
-      "events": {}
+      "events": {
+        "2026-12-10": [
+          {
+            "name": "Junior Stemposki",
+            "time": "20:30:00-03:00",
+            "description": null
+          }
+        ]
+      }
     },
     {
       "nome": "Clay Highway",
       "ig": "https://www.instagram.com/clayhighway/",
       "bairro": "Capão Raso",
       "cat": "Raiz",
-      "events": {
-        "2026-12-05": [
-          {
-            "name": "Summer Eletrohits com DJ André Werneck",
-            "time": null,
-            "description": null
-          },
-          {
-            "name": "Summer Eletrohits - DJ André Werneck e DJ Murillo Mongelo",
-            "time": null,
-            "description": null
-          }
-        ]
-      }
+      "events": {}
     },
     {
       "nome": "Armazém Garage",
       "ig": "https://www.instagram.com/armazemgaragem/",
       "bairro": "Santo Inácio",
       "cat": "Raiz",
-      "events": {
-        "2026-12-05": [
-          {
-            "name": "In Concert Hits e Hawks",
-            "time": "18:30:00.000Z",
-            "description": null
-          }
-        ],
-        "2026-12-06": [
-          {
-            "name": "Escola de Música Fantástica 10 Anos e Flow Age",
-            "time": "14:00:00.000Z",
-            "description": null
-          }
-        ]
-      }
+      "events": {}
     },
     {
       "nome": "Old Jack",
