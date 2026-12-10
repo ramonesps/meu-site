@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T22:46:37.792Z",
-  "week_start": "2026-12-07",
+  "updated_at": "2026-12-10T00:05:43.897Z",
+  "week_start": "2026-12-09",
   "model": "gemini-2.5-flash",
   "venues": [
     {
@@ -8,7 +8,41 @@
       "ig": "https://www.instagram.com/wearebastardspub/",
       "bairro": "Água Verde",
       "cat": "Gourmet",
-      "events": {}
+      "events": {
+        "2026-12-09": [
+          {
+            "name": "Duda e Léo Vaz",
+            "time": "20:20:00.0000000-00:00",
+            "description": null
+          }
+        ],
+        "2026-12-10": [
+          {
+            "name": "Xima Trio",
+            "time": "20:20:00.0000000-00:00",
+            "description": null
+          }
+        ],
+        "2026-12-11": [
+          {
+            "name": "Zoio Trio",
+            "time": "20:00:00.0000000-00:00",
+            "description": null
+          },
+          {
+            "name": "Folks Trio",
+            "time": "22:30:00.0000000-00:00",
+            "description": null
+          }
+        ],
+        "2026-12-12": [
+          {
+            "name": "Sonora 4",
+            "time": "21:30:00.0000000-00:00",
+            "description": null
+          }
+        ]
+      }
     },
     {
       "nome": "Cross Roads",
@@ -30,7 +64,53 @@
       "ig": "https://www.instagram.com/hrccuritiba/",
       "bairro": "Batel",
       "cat": "Gourmet",
-      "events": {}
+      "events": {
+        "2026-12-09": [
+          {
+            "name": "Evento Privado",
+            "time": null,
+            "description": null
+          }
+        ],
+        "2026-12-10": [
+          {
+            "name": "Evento Privado",
+            "time": null,
+            "description": null
+          }
+        ],
+        "2026-12-11": [
+          {
+            "name": "Evento Privado",
+            "time": null,
+            "description": null
+          }
+        ],
+        "2026-12-12": [
+          {
+            "name": "Code Fire: Jingle Rock",
+            "time": "12:30:00.000Z",
+            "description": null
+          },
+          {
+            "name": "Old Socks (Rock Clássico)",
+            "time": "19:30:00.000Z",
+            "description": null
+          }
+        ],
+        "2026-12-13": [
+          {
+            "name": "Renan Henrique (Pop Rock Acústico)",
+            "time": "12:30:00.000Z",
+            "description": null
+          },
+          {
+            "name": "Evento Privado",
+            "time": "19:30:00.000Z",
+            "description": null
+          }
+        ]
+      }
     },
     {
       "nome": "Sheridans",
@@ -44,7 +124,48 @@
       "ig": "https://www.instagram.com/bardafabricabastards/",
       "bairro": "Bom Retiro",
       "cat": "Gourmet",
-      "events": {}
+      "events": {
+        "2026-12-09": [
+          {
+            "name": "Danni Distler Duo",
+            "time": "19:30:00-03:00",
+            "description": null
+          }
+        ],
+        "2026-12-10": [
+          {
+            "name": "Evento Privado",
+            "time": null,
+            "description": null
+          }
+        ],
+        "2026-12-11": [
+          {
+            "name": "Banda Gran Verano",
+            "time": "20:00:00-03:00",
+            "description": null
+          }
+        ],
+        "2026-12-12": [
+          {
+            "name": "Golden Rock Duo",
+            "time": "16:00:00-03:00",
+            "description": null
+          },
+          {
+            "name": "Lady Die",
+            "time": "20:00:00-03:00",
+            "description": null
+          }
+        ],
+        "2026-12-13": [
+          {
+            "name": "Moonshine",
+            "time": "16:00:00-03:00",
+            "description": null
+          }
+        ]
+      }
     },
     {
       "nome": "Maniacs",
@@ -140,7 +261,19 @@
         "2026-12-09": [
           {
             "name": "Feijoada",
-            "time": "11:30:00-03:00",
+            "time": null,
+            "description": null
+          },
+          {
+            "name": "Tributo Stevie Ray Vaughan com Gabriel Lourenço",
+            "time": null,
+            "description": null
+          }
+        ],
+        "2026-12-12": [
+          {
+            "name": "Feijoada",
+            "time": null,
             "description": null
           }
         ]
@@ -158,7 +291,15 @@
       "ig": "https://www.instagram.com/bloodrockbar/",
       "bairro": "São Francisco",
       "cat": "Palco e Show",
-      "events": {}
+      "events": {
+        "2026-12-12": [
+          {
+            "name": "Especial Big 4",
+            "time": "21:00:00-03:00",
+            "description": null
+          }
+        ]
+      }
     },
     {
       "nome": "Seb's Rock Bar",
@@ -216,7 +357,22 @@
       "ig": "https://www.instagram.com/clayhighway/",
       "bairro": "Capão Raso",
       "cat": "Raiz",
-      "events": {}
+      "events": {
+        "2026-12-11": [
+          {
+            "name": "Bee Gees SC e Abba Revivel Cover",
+            "time": null,
+            "description": null
+          }
+        ],
+        "2026-12-13": [
+          {
+            "name": "Youngs – AC/DC Cover",
+            "time": "20:30:00-03:00",
+            "description": null
+          }
+        ]
+      }
     },
     {
       "nome": "Armazém Garage",
