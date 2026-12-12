@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T00:05:43.897Z",
-  "week_start": "2026-12-09",
+  "updated_at": "2026-12-12T02:22:56.783Z",
+  "week_start": "2026-12-11",
   "model": "gemini-2.5-flash",
   "venues": [
     {
@@ -9,20 +9,6 @@
       "bairro": "Água Verde",
       "cat": "Gourmet",
       "events": {
-        "2026-12-09": [
-          {
-            "name": "Duda e Léo Vaz",
-            "time": "20:20:00.0000000-00:00",
-            "description": null
-          }
-        ],
-        "2026-12-10": [
-          {
-            "name": "Xima Trio",
-            "time": "20:20:00.0000000-00:00",
-            "description": null
-          }
-        ],
         "2026-12-11": [
           {
             "name": "Zoio Trio",
@@ -53,7 +39,12 @@
         "2026-12-13": [
           {
             "name": "Thunderstruck de Natal",
-            "time": "15:00:00-03:00",
+            "time": "15:00:00.000Z",
+            "description": null
+          },
+          {
+            "name": "Thunder de Natal",
+            "time": "15:00:00.000Z",
             "description": null
           }
         ]
@@ -65,20 +56,6 @@
       "bairro": "Batel",
       "cat": "Gourmet",
       "events": {
-        "2026-12-09": [
-          {
-            "name": "Evento Privado",
-            "time": null,
-            "description": null
-          }
-        ],
-        "2026-12-10": [
-          {
-            "name": "Evento Privado",
-            "time": null,
-            "description": null
-          }
-        ],
         "2026-12-11": [
           {
             "name": "Evento Privado",
@@ -125,20 +102,6 @@
       "bairro": "Bom Retiro",
       "cat": "Gourmet",
       "events": {
-        "2026-12-09": [
-          {
-            "name": "Danni Distler Duo",
-            "time": "19:30:00-03:00",
-            "description": null
-          }
-        ],
-        "2026-12-10": [
-          {
-            "name": "Evento Privado",
-            "time": null,
-            "description": null
-          }
-        ],
         "2026-12-11": [
           {
             "name": "Banda Gran Verano",
@@ -175,8 +138,8 @@
       "events": {
         "2026-12-13": [
           {
-            "name": "10 Anos do Bar",
-            "time": "11:00:00.000Z",
+            "name": "10 Anos",
+            "time": "11:00:00-03:00",
             "description": null
           }
         ]
@@ -197,34 +160,8 @@
       "events": {
         "2026-12-12": [
           {
-            "name": "MTV 2000 + Califórnia Fest",
-            "time": null,
-            "description": null
-          },
-          {
             "name": "Califórnia Fest + MTV 2000",
-            "time": "16:00:00-03:00",
-            "description": null
-          }
-        ],
-        "2026-12-10": [
-          {
-            "name": "Open da Mulherada e Música ao Vivo",
-            "time": "19:00:00-03:00",
-            "description": null
-          }
-        ],
-        "2026-12-11": [
-          {
-            "name": "Mystic Light Duo",
-            "time": "21:00:00-03:00",
-            "description": null
-          }
-        ],
-        "2026-12-13": [
-          {
-            "name": "Dominguera com DJ Rafael Trucker",
-            "time": "21:00:00-03:00",
+            "time": "16:00:00-00:00",
             "description": null
           }
         ]
@@ -258,18 +195,6 @@
       "bairro": "Centro",
       "cat": "Gourmet",
       "events": {
-        "2026-12-09": [
-          {
-            "name": "Feijoada",
-            "time": null,
-            "description": null
-          },
-          {
-            "name": "Tributo Stevie Ray Vaughan com Gabriel Lourenço",
-            "time": null,
-            "description": null
-          }
-        ],
         "2026-12-12": [
           {
             "name": "Feijoada",
@@ -307,20 +232,6 @@
       "bairro": "Boqueirão",
       "cat": "Palco e Show",
       "events": {
-        "2026-12-11": [
-          {
-            "name": "Banda Club Soda e Open Food",
-            "time": "19:00:00.000Z",
-            "description": null
-          }
-        ],
-        "2026-12-10": [
-          {
-            "name": "Coração Pirata Roupa Nova Cover",
-            "time": "19:00:00-03:00",
-            "description": null
-          }
-        ],
         "2026-12-12": [
           {
             "name": "Os Embalos de Sebaldo a Noite",
@@ -343,10 +254,17 @@
       "bairro": "Bairro Alto",
       "cat": "Raiz",
       "events": {
-        "2026-12-10": [
+        "2026-12-11": [
           {
-            "name": "Junior Stemposki",
-            "time": "20:30:00-03:00",
+            "name": "Banda Cena 8 - Rock Nacional",
+            "time": null,
+            "description": null
+          }
+        ],
+        "2026-12-12": [
+          {
+            "name": "Tiago Win & Banda",
+            "time": null,
             "description": null
           }
         ]
@@ -379,7 +297,29 @@
       "ig": "https://www.instagram.com/armazemgaragem/",
       "bairro": "Santo Inácio",
       "cat": "Raiz",
-      "events": {}
+      "events": {
+        "2026-12-11": [
+          {
+            "name": "Sérgio Ramos - Aniversário de 11 anos de Legião Urbana Cover",
+            "time": "21:00:00.000Z",
+            "description": null
+          }
+        ],
+        "2026-12-12": [
+          {
+            "name": "Apresentação dos Alunos do Instituto Airton Mann e Flash N Back",
+            "time": "11:00:00.000Z",
+            "description": null
+          }
+        ],
+        "2026-12-13": [
+          {
+            "name": "Evento Grupo Muzenza, Dama de Paus 30 Anos e Take Off",
+            "time": "11:00:00.000Z",
+            "description": null
+          }
+        ]
+      }
     },
     {
       "nome": "Old Jack",
