@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T02:22:56.783Z",
-  "week_start": "2026-12-11",
+  "updated_at": "2026-12-14T00:46:07.679Z",
+  "week_start": "2026-12-13",
   "model": "gemini-2.5-flash",
   "venues": [
     {
@@ -9,22 +9,20 @@
       "bairro": "Água Verde",
       "cat": "Gourmet",
       "events": {
-        "2026-12-11": [
+        "2026-12-18": [
           {
-            "name": "Zoio Trio",
-            "time": "20:00:00.0000000-00:00",
+            "name": "Baile Brasa e Os Caras do CBJR",
+            "time": "18:00:00.000Z",
             "description": null
           },
           {
-            "name": "Folks Trio",
-            "time": "22:30:00.0000000-00:00",
+            "name": "Vira-Latas na Pista especial de Natal - Baile Brasa e CBRJ",
+            "time": "18:00:00-03:00",
             "description": null
-          }
-        ],
-        "2026-12-12": [
+          },
           {
-            "name": "Sonora 4",
-            "time": "21:30:00.0000000-00:00",
+            "name": "Esqueceram o Vira-Lata! - Especial de Natal",
+            "time": "18:00:00-03:00",
             "description": null
           }
         ]
@@ -55,39 +53,7 @@
       "ig": "https://www.instagram.com/hrccuritiba/",
       "bairro": "Batel",
       "cat": "Gourmet",
-      "events": {
-        "2026-12-11": [
-          {
-            "name": "Evento Privado",
-            "time": null,
-            "description": null
-          }
-        ],
-        "2026-12-12": [
-          {
-            "name": "Code Fire: Jingle Rock",
-            "time": "12:30:00.000Z",
-            "description": null
-          },
-          {
-            "name": "Old Socks (Rock Clássico)",
-            "time": "19:30:00.000Z",
-            "description": null
-          }
-        ],
-        "2026-12-13": [
-          {
-            "name": "Renan Henrique (Pop Rock Acústico)",
-            "time": "12:30:00.000Z",
-            "description": null
-          },
-          {
-            "name": "Evento Privado",
-            "time": "19:30:00.000Z",
-            "description": null
-          }
-        ]
-      }
+      "events": {}
     },
     {
       "nome": "Sheridans",
@@ -101,34 +67,7 @@
       "ig": "https://www.instagram.com/bardafabricabastards/",
       "bairro": "Bom Retiro",
       "cat": "Gourmet",
-      "events": {
-        "2026-12-11": [
-          {
-            "name": "Banda Gran Verano",
-            "time": "20:00:00-03:00",
-            "description": null
-          }
-        ],
-        "2026-12-12": [
-          {
-            "name": "Golden Rock Duo",
-            "time": "16:00:00-03:00",
-            "description": null
-          },
-          {
-            "name": "Lady Die",
-            "time": "20:00:00-03:00",
-            "description": null
-          }
-        ],
-        "2026-12-13": [
-          {
-            "name": "Moonshine",
-            "time": "16:00:00-03:00",
-            "description": null
-          }
-        ]
-      }
+      "events": {}
     },
     {
       "nome": "Maniacs",
@@ -157,15 +96,7 @@
       "ig": "https://www.instagram.com/distrito.1340/",
       "bairro": "Seminário",
       "cat": "Gourmet",
-      "events": {
-        "2026-12-12": [
-          {
-            "name": "Califórnia Fest + MTV 2000",
-            "time": "16:00:00-00:00",
-            "description": null
-          }
-        ]
-      }
+      "events": {}
     },
     {
       "nome": "Barbarium",
@@ -179,15 +110,7 @@
       "ig": "https://www.instagram.com/dobruckibar/",
       "bairro": "Rebouças",
       "cat": "Gourmet",
-      "events": {
-        "2026-12-12": [
-          {
-            "name": "Música ao vivo",
-            "time": null,
-            "description": null
-          }
-        ]
-      }
+      "events": {}
     },
     {
       "nome": "Jokers",
@@ -195,10 +118,10 @@
       "bairro": "Centro",
       "cat": "Gourmet",
       "events": {
-        "2026-12-12": [
+        "2026-12-17": [
           {
-            "name": "Feijoada",
-            "time": null,
+            "name": "Black Celebration Fest: The Cure & Siouxsie and the Banshees",
+            "time": "20:00:00.000Z",
             "description": null
           }
         ]
@@ -217,10 +140,17 @@
       "bairro": "São Francisco",
       "cat": "Palco e Show",
       "events": {
-        "2026-12-12": [
+        "2026-12-18": [
           {
-            "name": "Especial Big 4",
-            "time": "21:00:00-03:00",
+            "name": "Especial My Chemical Romance, Bring Me The Horizon, Bad Omens, Asking Alexandria",
+            "time": "21:30:00-03:00",
+            "description": null
+          }
+        ],
+        "2026-12-19": [
+          {
+            "name": "Master of Reality - Black Sabbath Cover",
+            "time": "22:00:00.000Z",
             "description": null
           }
         ]
@@ -231,15 +161,7 @@
       "ig": "https://www.instagram.com/sebas_rock_bar/",
       "bairro": "Boqueirão",
       "cat": "Palco e Show",
-      "events": {
-        "2026-12-12": [
-          {
-            "name": "Os Embalos de Sebaldo a Noite",
-            "time": "19:00:00-03:00",
-            "description": null
-          }
-        ]
-      }
+      "events": {}
     },
     {
       "nome": "Belvedere",
@@ -253,22 +175,7 @@
       "ig": "https://www.instagram.com/resistenciarock/",
       "bairro": "Bairro Alto",
       "cat": "Raiz",
-      "events": {
-        "2026-12-11": [
-          {
-            "name": "Banda Cena 8 - Rock Nacional",
-            "time": null,
-            "description": null
-          }
-        ],
-        "2026-12-12": [
-          {
-            "name": "Tiago Win & Banda",
-            "time": null,
-            "description": null
-          }
-        ]
-      }
+      "events": {}
     },
     {
       "nome": "Clay Highway",
@@ -276,17 +183,10 @@
       "bairro": "Capão Raso",
       "cat": "Raiz",
       "events": {
-        "2026-12-11": [
-          {
-            "name": "Bee Gees SC e Abba Revivel Cover",
-            "time": null,
-            "description": null
-          }
-        ],
         "2026-12-13": [
           {
-            "name": "Youngs – AC/DC Cover",
-            "time": "20:30:00-03:00",
+            "name": "YOUNGS – AC/DC COVER",
+            "time": "20:30:00.000Z",
             "description": null
           }
         ]
@@ -298,20 +198,6 @@
       "bairro": "Santo Inácio",
       "cat": "Raiz",
       "events": {
-        "2026-12-11": [
-          {
-            "name": "Sérgio Ramos - Aniversário de 11 anos de Legião Urbana Cover",
-            "time": "21:00:00.000Z",
-            "description": null
-          }
-        ],
-        "2026-12-12": [
-          {
-            "name": "Apresentação dos Alunos do Instituto Airton Mann e Flash N Back",
-            "time": "11:00:00.000Z",
-            "description": null
-          }
-        ],
         "2026-12-13": [
           {
             "name": "Evento Grupo Muzenza, Dama de Paus 30 Anos e Take Off",
@@ -326,15 +212,7 @@
       "ig": "https://www.instagram.com/oldjackgaragebar/",
       "bairro": "Novo Mundo",
       "cat": "Raiz",
-      "events": {
-        "2026-12-11": [
-          {
-            "name": "13 Anos Jack Vermouth",
-            "time": "20:00:00.000Z",
-            "description": null
-          }
-        ]
-      }
+      "events": {}
     },
     {
       "nome": "Animals Pub",
