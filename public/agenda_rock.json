@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T00:46:07.679Z",
-  "week_start": "2026-12-13",
+  "updated_at": "2026-12-16T04:19:45.500Z",
+  "week_start": "2026-12-15",
   "model": "gemini-2.5-flash",
   "venues": [
     {
@@ -33,20 +33,7 @@
       "ig": "https://www.instagram.com/barcrossroads/",
       "bairro": "Água Verde",
       "cat": "Gourmet",
-      "events": {
-        "2026-12-13": [
-          {
-            "name": "Thunderstruck de Natal",
-            "time": "15:00:00.000Z",
-            "description": null
-          },
-          {
-            "name": "Thunder de Natal",
-            "time": "15:00:00.000Z",
-            "description": null
-          }
-        ]
-      }
+      "events": {}
     },
     {
       "nome": "Hard Rock",
@@ -74,15 +61,7 @@
       "ig": "https://www.instagram.com/bardamaniacs/",
       "bairro": "Cabral",
       "cat": "Gourmet",
-      "events": {
-        "2026-12-13": [
-          {
-            "name": "10 Anos",
-            "time": "11:00:00-03:00",
-            "description": null
-          }
-        ]
-      }
+      "events": {}
     },
     {
       "nome": "Rock Pizza",
@@ -96,7 +75,56 @@
       "ig": "https://www.instagram.com/distrito.1340/",
       "bairro": "Seminário",
       "cat": "Gourmet",
-      "events": {}
+      "events": {
+        "2026-12-17": [
+          {
+            "name": "Eddie Foster, Dama de Paus e Banda Hawks",
+            "time": "19:00:00.000Z",
+            "description": null
+          }
+        ],
+        "2026-12-18": [
+          {
+            "name": "Lady Die",
+            "time": "21:30:00.000Z",
+            "description": null
+          }
+        ],
+        "2026-12-19": [
+          {
+            "name": "Jingle Hells: Double Deck, Firecracker, Backstage Tributos e Candyman Club",
+            "time": "17:30:00.000Z",
+            "description": null
+          },
+          {
+            "name": "Jingle Hells - Double Deck",
+            "time": "17:30:00.000Z",
+            "description": null
+          },
+          {
+            "name": "Jingle Hells - Firecracker",
+            "time": "19:30:00.000Z",
+            "description": null
+          },
+          {
+            "name": "Jingle Hells - Backstage Tributos",
+            "time": "21:30:00.000Z",
+            "description": null
+          },
+          {
+            "name": "Jingle Hells - Candyman Club",
+            "time": "00:30:00.000Z",
+            "description": null
+          }
+        ],
+        "2026-12-20": [
+          {
+            "name": "Specialites",
+            "time": "21:00:00.000Z",
+            "description": null
+          }
+        ]
+      }
     },
     {
       "nome": "Barbarium",
@@ -110,7 +138,15 @@
       "ig": "https://www.instagram.com/dobruckibar/",
       "bairro": "Rebouças",
       "cat": "Gourmet",
-      "events": {}
+      "events": {
+        "2026-12-19": [
+          {
+            "name": "Musica ao vivo",
+            "time": null,
+            "description": null
+          }
+        ]
+      }
     },
     {
       "nome": "Jokers",
@@ -132,7 +168,15 @@
       "ig": "https://www.instagram.com/torkandroll/",
       "bairro": "Rebouças",
       "cat": "Palco e Show",
-      "events": {}
+      "events": {
+        "2026-12-17": [
+          {
+            "name": "VIOLET e 74 JAIBREAK",
+            "time": "20:00:00.000Z",
+            "description": null
+          }
+        ]
+      }
     },
     {
       "nome": "Blood Rock",
@@ -161,7 +205,15 @@
       "ig": "https://www.instagram.com/sebas_rock_bar/",
       "bairro": "Boqueirão",
       "cat": "Palco e Show",
-      "events": {}
+      "events": {
+        "2026-12-18": [
+          {
+            "name": "Banda Flash N' Back e Goma Bass",
+            "time": null,
+            "description": null
+          }
+        ]
+      }
     },
     {
       "nome": "Belvedere",
@@ -175,22 +227,29 @@
       "ig": "https://www.instagram.com/resistenciarock/",
       "bairro": "Bairro Alto",
       "cat": "Raiz",
-      "events": {}
+      "events": {
+        "2026-12-18": [
+          {
+            "name": "Banda CZAR",
+            "time": null,
+            "description": null
+          }
+        ],
+        "2026-12-19": [
+          {
+            "name": "Banda Rádio Fly",
+            "time": null,
+            "description": null
+          }
+        ]
+      }
     },
     {
       "nome": "Clay Highway",
       "ig": "https://www.instagram.com/clayhighway/",
       "bairro": "Capão Raso",
       "cat": "Raiz",
-      "events": {
-        "2026-12-13": [
-          {
-            "name": "YOUNGS – AC/DC COVER",
-            "time": "20:30:00.000Z",
-            "description": null
-          }
-        ]
-      }
+      "events": {}
     },
     {
       "nome": "Armazém Garage",
@@ -198,9 +257,37 @@
       "bairro": "Santo Inácio",
       "cat": "Raiz",
       "events": {
-        "2026-12-13": [
+        "2026-12-16": [
           {
-            "name": "Evento Grupo Muzenza, Dama de Paus 30 Anos e Take Off",
+            "name": "Drum Time Play",
+            "time": "19:00:00.000Z",
+            "description": null
+          }
+        ],
+        "2026-12-17": [
+          {
+            "name": "Golden Duo",
+            "time": "21:00:00.000Z",
+            "description": null
+          }
+        ],
+        "2026-12-18": [
+          {
+            "name": "Club Soda",
+            "time": "21:00:00.000Z",
+            "description": null
+          }
+        ],
+        "2026-12-19": [
+          {
+            "name": "Rockabilly Party",
+            "time": "11:00:00.000Z",
+            "description": null
+          }
+        ],
+        "2026-12-20": [
+          {
+            "name": "Garagem Texas Truck",
             "time": "11:00:00.000Z",
             "description": null
           }
