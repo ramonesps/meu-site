@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T04:19:45.500Z",
-  "week_start": "2026-12-15",
+  "updated_at": "2026-12-17T15:48:25.617Z",
+  "week_start": "2026-12-17",
   "model": "gemini-2.5-flash",
   "venues": [
     {
@@ -11,17 +11,7 @@
       "events": {
         "2026-12-18": [
           {
-            "name": "Baile Brasa e Os Caras do CBJR",
-            "time": "18:00:00.000Z",
-            "description": null
-          },
-          {
-            "name": "Vira-Latas na Pista especial de Natal - Baile Brasa e CBRJ",
-            "time": "18:00:00-03:00",
-            "description": null
-          },
-          {
-            "name": "Esqueceram o Vira-Lata! - Especial de Natal",
+            "name": "Vira-Latas na Pista: Especial de Natal (Baile Brasa e Os Caras do CBJR)",
             "time": "18:00:00-03:00",
             "description": null
           }
@@ -40,7 +30,46 @@
       "ig": "https://www.instagram.com/hrccuritiba/",
       "bairro": "Batel",
       "cat": "Gourmet",
-      "events": {}
+      "events": {
+        "2026-12-17": [
+          {
+            "name": "Evento Privado",
+            "time": null,
+            "description": null
+          }
+        ],
+        "2026-12-18": [
+          {
+            "name": "Code Fire: Jingle Rock",
+            "time": "19:30:00.0000000+00:00",
+            "description": null
+          }
+        ],
+        "2026-12-19": [
+          {
+            "name": "The Xico's (Rock Clássico)",
+            "time": "12:30:00.0000000+00:00",
+            "description": null
+          },
+          {
+            "name": "End Times (Pop Rock)",
+            "time": "19:30:00.0000000+00:00",
+            "description": null
+          }
+        ],
+        "2026-12-20": [
+          {
+            "name": "Ride For Hass",
+            "time": "11:00:00.0000000+00:00",
+            "description": null
+          },
+          {
+            "name": "Rockin 1000 - Especial de Natal",
+            "time": "18:00:00.0000000+00:00",
+            "description": null
+          }
+        ]
+      }
     },
     {
       "nome": "Sheridans",
@@ -54,7 +83,41 @@
       "ig": "https://www.instagram.com/bardafabricabastards/",
       "bairro": "Bom Retiro",
       "cat": "Gourmet",
-      "events": {}
+      "events": {
+        "2026-12-17": [
+          {
+            "name": "Duo & Famiglia",
+            "time": null,
+            "description": null
+          }
+        ],
+        "2026-12-18": [
+          {
+            "name": "Sugar Beat",
+            "time": "20:00:00.000Z",
+            "description": null
+          }
+        ],
+        "2026-12-19": [
+          {
+            "name": "Anacrônica Duo",
+            "time": "16:00:00.000Z",
+            "description": null
+          },
+          {
+            "name": "Válvula Vapor",
+            "time": "20:00:00.000Z",
+            "description": null
+          }
+        ],
+        "2026-12-20": [
+          {
+            "name": "Xima Trio",
+            "time": "16:00:00.000Z",
+            "description": null
+          }
+        ]
+      }
     },
     {
       "nome": "Maniacs",
@@ -153,15 +216,7 @@
       "ig": "https://www.instagram.com/jokerspub/",
       "bairro": "Centro",
       "cat": "Gourmet",
-      "events": {
-        "2026-12-17": [
-          {
-            "name": "Black Celebration Fest: The Cure & Siouxsie and the Banshees",
-            "time": "20:00:00.000Z",
-            "description": null
-          }
-        ]
-      }
+      "events": {}
     },
     {
       "nome": "Tork n' Roll",
@@ -187,13 +242,13 @@
         "2026-12-18": [
           {
             "name": "Especial My Chemical Romance, Bring Me The Horizon, Bad Omens, Asking Alexandria",
-            "time": "21:30:00-03:00",
+            "time": "21:30:00.000Z",
             "description": null
           }
         ],
         "2026-12-19": [
           {
-            "name": "Master of Reality - Black Sabbath Cover",
+            "name": "Black Sabbath - Master of Reality",
             "time": "22:00:00.000Z",
             "description": null
           }
@@ -249,7 +304,15 @@
       "ig": "https://www.instagram.com/clayhighway/",
       "bairro": "Capão Raso",
       "cat": "Raiz",
-      "events": {}
+      "events": {
+        "2026-12-18": [
+          {
+            "name": "Coração Pirata (Roupa Nova Cover) e Banda RW",
+            "time": "21:30:00-03:00",
+            "description": null
+          }
+        ]
+      }
     },
     {
       "nome": "Armazém Garage",
@@ -257,13 +320,6 @@
       "bairro": "Santo Inácio",
       "cat": "Raiz",
       "events": {
-        "2026-12-16": [
-          {
-            "name": "Drum Time Play",
-            "time": "19:00:00.000Z",
-            "description": null
-          }
-        ],
         "2026-12-17": [
           {
             "name": "Golden Duo",
@@ -299,7 +355,29 @@
       "ig": "https://www.instagram.com/oldjackgaragebar/",
       "bairro": "Novo Mundo",
       "cat": "Raiz",
-      "events": {}
+      "events": {
+        "2026-12-17": [
+          {
+            "name": "Karaokê",
+            "time": "18:00:00-03:00",
+            "description": null
+          }
+        ],
+        "2026-12-19": [
+          {
+            "name": "Creep Head",
+            "time": "20:30:00-03:00",
+            "description": null
+          }
+        ],
+        "2026-12-20": [
+          {
+            "name": "Rádio Waves",
+            "time": "20:30:00-03:00",
+            "description": null
+          }
+        ]
+      }
     },
     {
       "nome": "Animals Pub",
