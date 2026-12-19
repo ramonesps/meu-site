@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T15:48:25.617Z",
-  "week_start": "2026-12-17",
+  "updated_at": "2026-12-19T15:01:24.507Z",
+  "week_start": "2026-12-19",
   "model": "gemini-2.5-flash",
   "venues": [
     {
@@ -8,15 +8,7 @@
       "ig": "https://www.instagram.com/wearebastardspub/",
       "bairro": "Água Verde",
       "cat": "Gourmet",
-      "events": {
-        "2026-12-18": [
-          {
-            "name": "Vira-Latas na Pista: Especial de Natal (Baile Brasa e Os Caras do CBJR)",
-            "time": "18:00:00-03:00",
-            "description": null
-          }
-        ]
-      }
+      "events": {}
     },
     {
       "nome": "Cross Roads",
@@ -31,20 +23,6 @@
       "bairro": "Batel",
       "cat": "Gourmet",
       "events": {
-        "2026-12-17": [
-          {
-            "name": "Evento Privado",
-            "time": null,
-            "description": null
-          }
-        ],
-        "2026-12-18": [
-          {
-            "name": "Code Fire: Jingle Rock",
-            "time": "19:30:00.0000000+00:00",
-            "description": null
-          }
-        ],
         "2026-12-19": [
           {
             "name": "The Xico's (Rock Clássico)",
@@ -84,20 +62,6 @@
       "bairro": "Bom Retiro",
       "cat": "Gourmet",
       "events": {
-        "2026-12-17": [
-          {
-            "name": "Duo & Famiglia",
-            "time": null,
-            "description": null
-          }
-        ],
-        "2026-12-18": [
-          {
-            "name": "Sugar Beat",
-            "time": "20:00:00.000Z",
-            "description": null
-          }
-        ],
         "2026-12-19": [
           {
             "name": "Anacrônica Duo",
@@ -139,51 +103,25 @@
       "bairro": "Seminário",
       "cat": "Gourmet",
       "events": {
-        "2026-12-17": [
-          {
-            "name": "Eddie Foster, Dama de Paus e Banda Hawks",
-            "time": "19:00:00.000Z",
-            "description": null
-          }
-        ],
-        "2026-12-18": [
-          {
-            "name": "Lady Die",
-            "time": "21:30:00.000Z",
-            "description": null
-          }
-        ],
         "2026-12-19": [
           {
-            "name": "Jingle Hells: Double Deck, Firecracker, Backstage Tributos e Candyman Club",
+            "name": "Double Deck",
             "time": "17:30:00.000Z",
             "description": null
           },
           {
-            "name": "Jingle Hells - Double Deck",
-            "time": "17:30:00.000Z",
-            "description": null
-          },
-          {
-            "name": "Jingle Hells - Firecracker",
+            "name": "Firecracker",
             "time": "19:30:00.000Z",
             "description": null
           },
           {
-            "name": "Jingle Hells - Backstage Tributos",
+            "name": "Backstage Tributos",
             "time": "21:30:00.000Z",
             "description": null
           },
           {
-            "name": "Jingle Hells - Candyman Club",
+            "name": "Candyman Club",
             "time": "00:30:00.000Z",
-            "description": null
-          }
-        ],
-        "2026-12-20": [
-          {
-            "name": "Specialites",
-            "time": "21:00:00.000Z",
             "description": null
           }
         ]
@@ -201,15 +139,7 @@
       "ig": "https://www.instagram.com/dobruckibar/",
       "bairro": "Rebouças",
       "cat": "Gourmet",
-      "events": {
-        "2026-12-19": [
-          {
-            "name": "Musica ao vivo",
-            "time": null,
-            "description": null
-          }
-        ]
-      }
+      "events": {}
     },
     {
       "nome": "Jokers",
@@ -224,10 +154,15 @@
       "bairro": "Rebouças",
       "cat": "Palco e Show",
       "events": {
-        "2026-12-17": [
+        "2026-12-20": [
           {
-            "name": "VIOLET e 74 JAIBREAK",
-            "time": "20:00:00.000Z",
+            "name": "Seca Barril - Radio Vinil",
+            "time": "19:00:00-03:00",
+            "description": null
+          },
+          {
+            "name": "Seca Barril - Delorean",
+            "time": "21:30:00-03:00",
             "description": null
           }
         ]
@@ -239,13 +174,6 @@
       "bairro": "São Francisco",
       "cat": "Palco e Show",
       "events": {
-        "2026-12-18": [
-          {
-            "name": "Especial My Chemical Romance, Bring Me The Horizon, Bad Omens, Asking Alexandria",
-            "time": "21:30:00.000Z",
-            "description": null
-          }
-        ],
         "2026-12-19": [
           {
             "name": "Black Sabbath - Master of Reality",
@@ -261,10 +189,10 @@
       "bairro": "Boqueirão",
       "cat": "Palco e Show",
       "events": {
-        "2026-12-18": [
+        "2026-12-19": [
           {
-            "name": "Banda Flash N' Back e Goma Bass",
-            "time": null,
+            "name": "Tinto Seco, The Shadettes e Made in CWB",
+            "time": "19:00:00.000Z",
             "description": null
           }
         ]
@@ -282,37 +210,14 @@
       "ig": "https://www.instagram.com/resistenciarock/",
       "bairro": "Bairro Alto",
       "cat": "Raiz",
-      "events": {
-        "2026-12-18": [
-          {
-            "name": "Banda CZAR",
-            "time": null,
-            "description": null
-          }
-        ],
-        "2026-12-19": [
-          {
-            "name": "Banda Rádio Fly",
-            "time": null,
-            "description": null
-          }
-        ]
-      }
+      "events": {}
     },
     {
       "nome": "Clay Highway",
       "ig": "https://www.instagram.com/clayhighway/",
       "bairro": "Capão Raso",
       "cat": "Raiz",
-      "events": {
-        "2026-12-18": [
-          {
-            "name": "Coração Pirata (Roupa Nova Cover) e Banda RW",
-            "time": "21:30:00-03:00",
-            "description": null
-          }
-        ]
-      }
+      "events": {}
     },
     {
       "nome": "Armazém Garage",
@@ -320,20 +225,6 @@
       "bairro": "Santo Inácio",
       "cat": "Raiz",
       "events": {
-        "2026-12-17": [
-          {
-            "name": "Golden Duo",
-            "time": "21:00:00.000Z",
-            "description": null
-          }
-        ],
-        "2026-12-18": [
-          {
-            "name": "Club Soda",
-            "time": "21:00:00.000Z",
-            "description": null
-          }
-        ],
         "2026-12-19": [
           {
             "name": "Rockabilly Party",
@@ -356,13 +247,6 @@
       "bairro": "Novo Mundo",
       "cat": "Raiz",
       "events": {
-        "2026-12-17": [
-          {
-            "name": "Karaokê",
-            "time": "18:00:00-03:00",
-            "description": null
-          }
-        ],
         "2026-12-19": [
           {
             "name": "Creep Head",
