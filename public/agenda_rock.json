@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T15:01:24.507Z",
-  "week_start": "2026-12-19",
+  "updated_at": "2026-12-21T18:51:14.350Z",
+  "week_start": "2026-12-21",
   "model": "gemini-2.5-flash",
   "venues": [
     {
@@ -22,32 +22,7 @@
       "ig": "https://www.instagram.com/hrccuritiba/",
       "bairro": "Batel",
       "cat": "Gourmet",
-      "events": {
-        "2026-12-19": [
-          {
-            "name": "The Xico's (Rock Clássico)",
-            "time": "12:30:00.0000000+00:00",
-            "description": null
-          },
-          {
-            "name": "End Times (Pop Rock)",
-            "time": "19:30:00.0000000+00:00",
-            "description": null
-          }
-        ],
-        "2026-12-20": [
-          {
-            "name": "Ride For Hass",
-            "time": "11:00:00.0000000+00:00",
-            "description": null
-          },
-          {
-            "name": "Rockin 1000 - Especial de Natal",
-            "time": "18:00:00.0000000+00:00",
-            "description": null
-          }
-        ]
-      }
+      "events": {}
     },
     {
       "nome": "Sheridans",
@@ -62,22 +37,36 @@
       "bairro": "Bom Retiro",
       "cat": "Gourmet",
       "events": {
-        "2026-12-19": [
+        "2026-12-25": [
           {
-            "name": "Anacrônica Duo",
+            "name": "Dog Save The Christmas",
             "time": "16:00:00.000Z",
             "description": null
           },
           {
-            "name": "Válvula Vapor",
-            "time": "20:00:00.000Z",
+            "name": "Aberto",
+            "time": "16:00:00.000Z",
             "description": null
           }
         ],
-        "2026-12-20": [
+        "2026-12-24": [
           {
-            "name": "Xima Trio",
-            "time": "16:00:00.000Z",
+            "name": "Fechado",
+            "time": null,
+            "description": null
+          }
+        ],
+        "2026-12-26": [
+          {
+            "name": "Aberto normalmente",
+            "time": "12:00:00.000Z",
+            "description": null
+          }
+        ],
+        "2026-12-27": [
+          {
+            "name": "Aberto normalmente",
+            "time": "12:00:00.000Z",
             "description": null
           }
         ]
@@ -102,37 +91,41 @@
       "ig": "https://www.instagram.com/distrito.1340/",
       "bairro": "Seminário",
       "cat": "Gourmet",
-      "events": {
-        "2026-12-19": [
-          {
-            "name": "Double Deck",
-            "time": "17:30:00.000Z",
-            "description": null
-          },
-          {
-            "name": "Firecracker",
-            "time": "19:30:00.000Z",
-            "description": null
-          },
-          {
-            "name": "Backstage Tributos",
-            "time": "21:30:00.000Z",
-            "description": null
-          },
-          {
-            "name": "Candyman Club",
-            "time": "00:30:00.000Z",
-            "description": null
-          }
-        ]
-      }
+      "events": {}
     },
     {
       "nome": "Barbarium",
       "ig": "https://www.instagram.com/barbariumpub/",
       "bairro": "Rebouças",
       "cat": "Gourmet",
-      "events": {}
+      "events": {
+        "2026-12-25": [
+          {
+            "name": "Aberto Direto",
+            "time": null,
+            "description": null
+          },
+          {
+            "name": "Radiophonics",
+            "time": "21:00:00.000Z",
+            "description": null
+          }
+        ],
+        "2026-12-26": [
+          {
+            "name": "Aberto Direto",
+            "time": null,
+            "description": null
+          }
+        ],
+        "2026-12-27": [
+          {
+            "name": "Aberto Direto",
+            "time": null,
+            "description": null
+          }
+        ]
+      }
     },
     {
       "nome": "Dobrucki",
@@ -146,27 +139,22 @@
       "ig": "https://www.instagram.com/jokerspub/",
       "bairro": "Centro",
       "cat": "Gourmet",
-      "events": {}
+      "events": {
+        "2026-12-22": [
+          {
+            "name": "Terça Celta Especial Midsommar - Solstício de Verão",
+            "time": "19:00:00.000Z",
+            "description": null
+          }
+        ]
+      }
     },
     {
       "nome": "Tork n' Roll",
       "ig": "https://www.instagram.com/torkandroll/",
       "bairro": "Rebouças",
       "cat": "Palco e Show",
-      "events": {
-        "2026-12-20": [
-          {
-            "name": "Seca Barril - Radio Vinil",
-            "time": "19:00:00-03:00",
-            "description": null
-          },
-          {
-            "name": "Seca Barril - Delorean",
-            "time": "21:30:00-03:00",
-            "description": null
-          }
-        ]
-      }
+      "events": {}
     },
     {
       "nome": "Blood Rock",
@@ -174,9 +162,16 @@
       "bairro": "São Francisco",
       "cat": "Palco e Show",
       "events": {
-        "2026-12-19": [
+        "2026-12-26": [
           {
-            "name": "Black Sabbath - Master of Reality",
+            "name": "Dirty Jack (AC/DC Cover) e Iron Clan",
+            "time": "21:30:00-03:00",
+            "description": null
+          }
+        ],
+        "2026-12-25": [
+          {
+            "name": "Double Deck - Dark Christmas",
             "time": "22:00:00.000Z",
             "description": null
           }
@@ -188,15 +183,7 @@
       "ig": "https://www.instagram.com/sebas_rock_bar/",
       "bairro": "Boqueirão",
       "cat": "Palco e Show",
-      "events": {
-        "2026-12-19": [
-          {
-            "name": "Tinto Seco, The Shadettes e Made in CWB",
-            "time": "19:00:00.000Z",
-            "description": null
-          }
-        ]
-      }
+      "events": {}
     },
     {
       "nome": "Belvedere",
@@ -217,51 +204,36 @@
       "ig": "https://www.instagram.com/clayhighway/",
       "bairro": "Capão Raso",
       "cat": "Raiz",
-      "events": {}
+      "events": {
+        "2026-12-26": [
+          {
+            "name": "After Christmas Flashbacks",
+            "time": null,
+            "description": null
+          }
+        ],
+        "2026-12-27": [
+          {
+            "name": "Banda Geração Coca Cola",
+            "time": "20:30:00-03:00",
+            "description": null
+          }
+        ]
+      }
     },
     {
       "nome": "Armazém Garage",
       "ig": "https://www.instagram.com/armazemgaragem/",
       "bairro": "Santo Inácio",
       "cat": "Raiz",
-      "events": {
-        "2026-12-19": [
-          {
-            "name": "Rockabilly Party",
-            "time": "11:00:00.000Z",
-            "description": null
-          }
-        ],
-        "2026-12-20": [
-          {
-            "name": "Garagem Texas Truck",
-            "time": "11:00:00.000Z",
-            "description": null
-          }
-        ]
-      }
+      "events": {}
     },
     {
       "nome": "Old Jack",
       "ig": "https://www.instagram.com/oldjackgaragebar/",
       "bairro": "Novo Mundo",
       "cat": "Raiz",
-      "events": {
-        "2026-12-19": [
-          {
-            "name": "Creep Head",
-            "time": "20:30:00-03:00",
-            "description": null
-          }
-        ],
-        "2026-12-20": [
-          {
-            "name": "Rádio Waves",
-            "time": "20:30:00-03:00",
-            "description": null
-          }
-        ]
-      }
+      "events": {}
     },
     {
       "nome": "Animals Pub",
