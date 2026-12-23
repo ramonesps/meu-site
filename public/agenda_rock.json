@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T18:51:14.350Z",
-  "week_start": "2026-12-21",
+  "updated_at": "2026-12-23T16:31:12.437Z",
+  "week_start": "2026-12-23",
   "model": "gemini-2.5-flash",
   "venues": [
     {
@@ -15,7 +15,29 @@
       "ig": "https://www.instagram.com/barcrossroads/",
       "bairro": "Água Verde",
       "cat": "Gourmet",
-      "events": {}
+      "events": {
+        "2026-12-24": [
+          {
+            "name": "Merry Rock Christmas: Candyman Club + Backstage",
+            "time": "22:00:00-03:00",
+            "description": null
+          }
+        ],
+        "2026-12-25": [
+          {
+            "name": "Especial Bon Jovi & Guns N’ Roses",
+            "time": null,
+            "description": null
+          }
+        ],
+        "2026-12-26": [
+          {
+            "name": "Bandas Clássicas do Cross: Crackerjack, Syd Vinícius e The Elder",
+            "time": null,
+            "description": null
+          }
+        ]
+      }
     },
     {
       "nome": "Hard Rock",
@@ -132,29 +154,44 @@
       "ig": "https://www.instagram.com/dobruckibar/",
       "bairro": "Rebouças",
       "cat": "Gourmet",
-      "events": {}
-    },
-    {
-      "nome": "Jokers",
-      "ig": "https://www.instagram.com/jokerspub/",
-      "bairro": "Centro",
-      "cat": "Gourmet",
       "events": {
-        "2026-12-22": [
+        "2026-12-26": [
           {
-            "name": "Terça Celta Especial Midsommar - Solstício de Verão",
-            "time": "19:00:00.000Z",
+            "name": "Música ao vivo",
+            "time": null,
             "description": null
           }
         ]
       }
     },
     {
+      "nome": "Jokers",
+      "ig": "https://www.instagram.com/jokerspub/",
+      "bairro": "Centro",
+      "cat": "Gourmet",
+      "events": {}
+    },
+    {
       "nome": "Tork n' Roll",
       "ig": "https://www.instagram.com/torkandroll/",
       "bairro": "Rebouças",
       "cat": "Palco e Show",
-      "events": {}
+      "events": {
+        "2026-12-26": [
+          {
+            "name": "MTX Mofire + O Brown",
+            "time": "20:00:00-03:00",
+            "description": null
+          }
+        ],
+        "2026-12-27": [
+          {
+            "name": "Double Deck + Flash N Back",
+            "time": "19:00:00.000Z",
+            "description": null
+          }
+        ]
+      }
     },
     {
       "nome": "Blood Rock",
@@ -183,7 +220,20 @@
       "ig": "https://www.instagram.com/sebas_rock_bar/",
       "bairro": "Boqueirão",
       "cat": "Palco e Show",
-      "events": {}
+      "events": {
+        "2026-12-26": [
+          {
+            "name": "Backstage, Silvermoon e Delorean",
+            "time": "19:00:00-03:00",
+            "description": null
+          },
+          {
+            "name": "Festa de Encerramento do Ano com Backstage, Silvermoon e Delorean",
+            "time": "19:00:00-03:00",
+            "description": null
+          }
+        ]
+      }
     },
     {
       "nome": "Belvedere",
@@ -197,7 +247,15 @@
       "ig": "https://www.instagram.com/resistenciarock/",
       "bairro": "Bairro Alto",
       "cat": "Raiz",
-      "events": {}
+      "events": {
+        "2026-12-23": [
+          {
+            "name": "Rodízio de Petiscos",
+            "time": null,
+            "description": null
+          }
+        ]
+      }
     },
     {
       "nome": "Clay Highway",

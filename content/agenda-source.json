@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T18:44:30.372Z",
+  "generatedAt": "2026-12-23T16:23:22.442Z",
   "providers": {
     "instagram": "apify/instagram-api-scraper",
     "ai": "gemini-2.5-flash"
@@ -10,69 +10,70 @@
       "name": "Cross Roads",
       "instagram": "https://www.instagram.com/barcrossroads/",
       "handle": "barcrossroads",
-      "fetchedAt": "2026-12-19T14:55:56.099Z",
+      "fetchedAt": "2026-12-23T16:23:52.032Z",
       "posts": [
         {
-          "id": "DhBJhuIBEmK",
-          "caption": "Essa sexta-feira no Cross tá pesadíssima! Line com três bandas de peso fazendo tributos a três gigantes do rock!\n\n@wakeupsoad — tributo ao System Of A Down\n@meinteilrammsteincover — tributo ao Rammstein\n@hellsbellsbr — tributo ao AC/DC\n\n🗓️ Sexta-feira, 18 de dezembro\n⏰ Casa aberta a partir das 20h\n🎟️ Entrada: R$ 30\n\n#barcrossroads #curitiba #systemofadown #rammstein #acdc",
-          "mediaType": "Video",
-          "timestamp": "2026-12-16T17:33:48.000Z",
-          "permalink": "https://www.instagram.com/p/DhBJhuIBEmK/",
+          "id": "DhOlRLoFvvn",
+          "caption": "Programação pra semana de Natal? Temos 🤘 Já marca aí e vem curtir no Cross \n\n🎄 24/12 — Merry Rock Christmas\nCandyman Club + Backstage pra começar o Natal no melhor estilo.\n\n🔥 25/12 — Especial Bon Jovi & Guns N’ Roses\nUma noite dedicada a dois gigantes do rock!\n\n🎸 26/12 — Bandas Clássicas do Cross\nCrackerjack, Syd Vinícius e The Elder. Três bandas que fazem parte da história da nossa casa!\n\nJá sabe: de quinta a sábado, seu lugar é no Crossroads.\n\n📍 Av. Iguaçu, 2310 — Curitiba",
+          "mediaType": "Sidecar",
+          "timestamp": "2026-12-21T22:45:44.000Z",
+          "permalink": "https://www.instagram.com/p/DhOlRLoFvvn/",
           "images": [
-            "https://scontent-lga3-1.cdninstagram.com/v/t51.82787-15/958374868_18665846569003532_4181916039032253684_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzU2MzAzOTI5ODExMTg4MjE4NjY1ODQ2NTY2MDAzNTMy.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=i_vQtHHGvRMQ7kNvwGVJRl8&_nc_oc=AdoGSJZ0rdllwvwCu2c9tHsUmHKZ1mPlQjvEULEQxWZIMRLL4PUN7iGW-VlS_N9mn9k&_nc_zt=23&_nc_ht=scontent-lga3-1.cdninstagram.com&_nc_gid=DDPWzw2T16scpJ5U-lkv0A&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQVVOEvH5k1IwQ0W4G5FCwFBl4Svm_5WN4VGthtGTgb4lQ&oe=6B2C6212"
+            "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/958155138_1030654442869960_7534808428415748992_n.png?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NzM0MDg3NTAzMzA0NTgxOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=M2dxBdnTWWYQ7kNvwHak6Fp&_nc_oc=AdoWXH9azQs3QSKxhGprKnGZTxmcPUmRWKavBIbKmRGvwxPIkt1oVuRAhFYkVGONTlv8rcF9DRHBZJwriew6APq9&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=lMK1MQA_5a78ayC4FJesYw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQU24Tql_8noAAY_Q13uZ7UYmmLI_Udzi0VB1JtNIjHuFg&oe=6B31C0B0"
           ],
           "handle": "barcrossroads",
           "raw": {
             "ownerUsername": "barcrossroads",
-            "type": "Video",
-            "shortCode": "DhBJhuIBEmK"
+            "type": "Sidecar",
+            "shortCode": "DhOlRLoFvvn"
           },
           "analysis": {
-            "relevant": false,
-            "events": [],
-            "windowMax": "2026-12-25"
+            "relevant": true,
+            "events": [
+              {
+                "date": "2026-12-24",
+                "title": "Merry Rock Christmas: Candyman Club + Backstage",
+                "start_time": "22:00:00-03:00",
+                "confidence": "high",
+                "evidence": "24/12 — Merry Rock Christmas"
+              },
+              {
+                "date": "2026-12-25",
+                "title": "Especial Bon Jovi & Guns N’ Roses",
+                "start_time": null,
+                "confidence": "high",
+                "evidence": "25/12 — Especial Bon Jovi & Guns N’ Roses"
+              },
+              {
+                "date": "2026-12-26",
+                "title": "Bandas Clássicas do Cross: Crackerjack, Syd Vinícius e The Elder",
+                "start_time": null,
+                "confidence": "high",
+                "evidence": "26/12 — Bandas Clássicas do Cross"
+              }
+            ],
+            "windowMax": "2026-12-29"
           }
         },
         {
-          "id": "DhDZ3NSuAxz",
-          "caption": "Vai virar o ano em Curitiba? Então já sabe onde a gente se encontra!\n\nO NEW YEARS ROCK tá chegando pra fechar 2026 e começar 2027 com muito rock n’ roll, bandas ao vivo e uma virada no melhor estilo Cross!\n\n🎟️ Últimos dias para garantir seu ingresso antecipado. Não deixa pra depois!\n\n31/12 é no Crossroads!",
+          "id": "DhS-m6lBuNi",
+          "caption": "É amanhã! O Natal mais rock’n’roll da cidade! 🤘\n\nMerry Rock Christmas! Muito som ao vivo, shot de José Cuervo para os primeiros que chegarem, brincadeiras durante a noite e várias surpresas.\n\nA véspera de Natal tem endereço certo. Chama a galera e vem pro Cross!\n\n🎫 Ingressos antecipados no link da bio",
           "mediaType": "Video",
-          "timestamp": "2026-12-17T14:36:20.000Z",
-          "permalink": "https://www.instagram.com/p/DhDZ3NSuAxz/",
+          "timestamp": "2026-12-23T15:47:11.000Z",
+          "permalink": "https://www.instagram.com/p/DhS-m6lBuNi/",
           "images": [
-            "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958294639_18666458914003532_2585435037555194372_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NDE5NzgzNDU3MDI3MTg1OTE4NjY2NDU4OTExMDAzNTMy.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=-gfBXvgiIlkQ7kNvwF7ZZHk&_nc_oc=Adqe5rDFUulVD9DyRX23qLFwfk-GU-e0osNOXLJ7M8Q3xXTiVXWZ-huwmDgDhaEA7B2y8XiXijjpyh1kN4w9St3X&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=ZNAH5XT0PvlF6MRr17_OyQ&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQU4ledivk9WglW496ZYnsyG-tnlusOHtRISTJC9Itsk7A&oe=6B2C7650"
+            "https://instagram.fmem1-1.fna.fbcdn.net/v/t51.82787-15/958463492_18668999695003532_4845465525059194971_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1ODU4MTU2NzMzNjI3NjgzNDE4NjY4OTk5Njg5MDAzNTMy.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzIuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=5qKv_uw1cg0Q7kNvwHvB6MX&_nc_oc=AdpsjJQbJylVr_JTZzGT8QIUY-s0ZP1PiclbBXd-6V90fpNs8c1W71vybtnvNhQ170MmQJsfmS4XygrLTxg3VPgx&_nc_zt=23&_nc_ht=instagram.fmem1-1.fna&_nc_gid=MCxt_yRI0A0M79ERP4G6cw&_nc_ss=70b8c&_nc_ct=FQQlBhUILDwVCBUOJQQAAAA&oh=00_AQXEuNyJjQVoAFfdciaLNVhG3v37ZiXe3NTqGlj-cS4O3g&oe=6B31DCCC"
           ],
           "handle": "barcrossroads",
           "raw": {
             "ownerUsername": "barcrossroads",
             "type": "Video",
-            "shortCode": "DhDZ3NSuAxz"
+            "shortCode": "DhS-m6lBuNi"
           },
           "analysis": {
             "relevant": false,
             "events": [],
-            "windowMax": "2026-12-25"
-          }
-        },
-        {
-          "id": "Dg_JQc5NWIN",
-          "caption": "O último Thunder do ano deixou uma marca especial\n\nAlém de muito rock, tivemos uma corrente de solidariedade que só aconteceu graças a cada pessoa que participou e contribuiu com a arrecadação de brinquedos\n\nAgora, é hora desses presentes seguirem seu caminho até as crianças atendidas pela Associação Beneficente De Mãos Unidas, que realiza um trabalho tão importante junto a famílias em situação de vulnerabilidade\n\nNosso muito obrigado a todos que fizeram parte disso!\n\nO Rock é atitude. E essa é uma das que fazem a diferença 🤘🎸",
-          "mediaType": "Video",
-          "timestamp": "2026-12-15T22:53:16.000Z",
-          "permalink": "https://www.instagram.com/p/Dg_JQc5NWIN/",
-          "images": [
-            "https://instagram.flas1-2.fna.fbcdn.net/v/t51.82787-15/958781413_18665314441003532_3397350368010288107_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA1Mjk5ODkwMjYxMTUzNDM0OTE4NjY1MzE0NDM4MDAzNTMy.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=bqgFb8P_LNIQ7kNvwH2xXxq&_nc_oc=AdqRmdwMPG7if2kAQVA2iiXIAqOW_qCGSB9ifWMq8LGEHQwptHhKZwsVFC5ew_JNNT1w4u5k-q0ZCgkdAL7QJdgE&_nc_zt=23&_nc_ht=instagram.flas1-2.fna&_nc_gid=QlY6aKz9xkL3oplS4w0GqQ&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQWpwBRgYGyyVSpRSpNCCYbfSCNpgdILpf3Jv4c35lnS3w&oe=6B2C6298"
-          ],
-          "handle": "barcrossroads",
-          "raw": {
-            "ownerUsername": "barcrossroads",
-            "type": "Video",
-            "shortCode": "Dg_JQc5NWIN"
-          },
-          "analysis": {
-            "relevant": false,
-            "events": [],
-            "windowMax": "2026-12-25"
+            "windowMax": "2026-12-29"
           }
         }
       ]
@@ -82,29 +83,8 @@
       "name": "Sheridans",
       "instagram": "https://www.instagram.com/sheridansirishpub/",
       "handle": "sheridansirishpub",
-      "fetchedAt": "2026-12-19T14:56:36.946Z",
+      "fetchedAt": "2026-12-23T16:24:43.069Z",
       "posts": [
-        {
-          "id": "DcqxSXVn2rE",
-          "caption": "Essa história termina aqui. Mas, de alguma forma, ela continua. 💚\n\nNas memórias, nos encontros, nas amizades e em cada pessoa que fez parte desses 22 anos.\n\nObrigado por tudo.\n\nAté logo, Sheridan’s. ☘️",
-          "mediaType": "Image",
-          "timestamp": "2026-08-30T14:52:32.000Z",
-          "permalink": "https://www.instagram.com/p/DcqxSXVn2rE/",
-          "images": [
-            "https://scontent-atl3-1.cdninstagram.com/v/t39.30808-6/788019513_1503563518468879_7748132781373903126_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=Mzk3NTIwNjM4NzM5NjM0MDQyMA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuODgwLnNkci5yZWd1bGFyX3Bob3RvLkMzLiFBYkNRdmtyczlnRyJ9&_nc_ohc=wa8IOBgP2C4Q7kNvwGARUt5&_nc_oc=AdoYyeE9YhmyCoHUsEMm5yeKJNXU_4piUXEr1lL-IDAf3pa0gEENeFC-7sAq4nIIA_s&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=AvRdijWn8EC2JKjbsYvSLg&_nc_ss=70b8c&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQVaDLirYEmFy0kklaySt6letw5zKoMDouC927zsrlVMdw&oe=6B2C8601"
-          ],
-          "handle": "sheridansirishpub",
-          "raw": {
-            "ownerUsername": "sheridansirishpub",
-            "type": "Image",
-            "shortCode": "DcqxSXVn2rE"
-          },
-          "analysis": {
-            "relevant": false,
-            "events": [],
-            "windowMax": "2026-12-25"
-          }
-        },
         {
           "id": "Dco2kSBDIG1",
           "caption": "O Taco e o Sheridan’s estão abertos pela última vez por aqui. 💚\n\nÉ hoje. É a última. Vem viver esse último momento com a gente! 🍻☘️",
@@ -112,7 +92,7 @@
           "timestamp": "2026-08-29T21:00:10.000Z",
           "permalink": "https://www.instagram.com/p/Dco2kSBDIG1/",
           "images": [
-            "https://scontent-sea5-1.cdninstagram.com/v/t39.30808-6/786320452_1500904512068113_6568621984910061475_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=Mzk3NDY2NjY1ODkxMjE3NDUxNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4Ni5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=QyPpluHo1bMQ7kNvwFNTyEL&_nc_oc=AdrcbRaXPsRpGatJ1uxpqdgP9GxY39NhUIJ2Mo8eLuJ475JWTEtHLFVEFxeN0B1g4RY&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=YuqcCE2dH3ZeQ4CDko8rBA&_nc_ss=70b8c&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQUoq7ejhCpuIexev91PP0RUSvKNNOwljvpaN7H3c7xE4w&oe=6B2C735B"
+            "https://scontent-lax3-1.cdninstagram.com/v/t39.30808-6/786320452_1500904512068113_6568621984910061475_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=Mzk3NDY2NjY1ODkxMjE3NDUxNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4Ni5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=LAQqdPD1kVkQ7kNvwHDZwk3&_nc_oc=AdrldahI1foY2pVMvygzuC25E6x12oqZyx0S9-fjKGrc-yvtJBwrA0UZNsaIBHr6sIZvrjHnxNo4mEGBHBlLI6Wy&_nc_zt=23&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_gid=qU-BAlguDzYHuCbuvLrE3A&_nc_ss=70789&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQVApIFKNLt5r8YTJwLz_ErcFgmXhgXKNnvGIzRAZVVXKw&oe=6B31B95B"
           ],
           "handle": "sheridansirishpub",
           "raw": {
@@ -123,7 +103,28 @@
           "analysis": {
             "relevant": false,
             "events": [],
-            "windowMax": "2026-12-25"
+            "windowMax": "2026-12-29"
+          }
+        },
+        {
+          "id": "DcqxSXVn2rE",
+          "caption": "Essa história termina aqui. Mas, de alguma forma, ela continua. 💚\n\nNas memórias, nos encontros, nas amizades e em cada pessoa que fez parte desses 22 anos.\n\nObrigado por tudo.\n\nAté logo, Sheridan’s. ☘️",
+          "mediaType": "Image",
+          "timestamp": "2026-08-30T14:52:32.000Z",
+          "permalink": "https://www.instagram.com/p/DcqxSXVn2rE/",
+          "images": [
+            "https://scontent-mia3-2.cdninstagram.com/v/t39.30808-6/788019513_1503563518468879_7748132781373903126_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=Mzk3NTIwNjM4NzM5NjM0MDQyMA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuODgwLnNkci5yZWd1bGFyX3Bob3RvLkMyLiFBYkNRdmtyczlnRyJ9&_nc_ohc=fYkcMXMwclsQ7kNvwG55wqi&_nc_oc=AdqyW1V-Yv09zl0211l-9iEQbE07eJjnYfTzvDv6zxdFOyeKlddM0ODoNaxq1btMDoY&_nc_zt=23&_nc_ht=scontent-mia3-2.cdninstagram.com&_nc_gid=O5LC5jvty3iC7yAryhM31A&_nc_ss=70789&_nc_ct=FQQlAhUILDwVCBUCJQQAAAA&oh=00_AQXc2_bwx6NbN5IDy6v3eO_w4806C65QzRyUG_Xn2s-_rw&oe=6B31CC01"
+          ],
+          "handle": "sheridansirishpub",
+          "raw": {
+            "ownerUsername": "sheridansirishpub",
+            "type": "Image",
+            "shortCode": "DcqxSXVn2rE"
+          },
+          "analysis": {
+            "relevant": false,
+            "events": [],
+            "windowMax": "2026-12-29"
           }
         },
         {
@@ -133,7 +134,7 @@
           "timestamp": "2026-08-30T01:08:51.000Z",
           "permalink": "https://www.instagram.com/p/DcpScYbNwKW/",
           "images": [
-            "https://instagram.fric1-2.fna.fbcdn.net/v/t51.82787-15/787957187_18556810027076368_5236078073976921300_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=Mzk3NDc4OTI2MTM0MDExNTYwNjE4NTU2ODEwMDI0MDc2MzY4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=CnfUf4bd2n0Q7kNvwEXGmiP&_nc_oc=AdqU8c2G0ZqbulFAHzRUnUvv5zUbMB3dW4AkwiNEcs95fk2Bu7oIUwA8uLQe2ZXYeUx1Oxf0IlH_In-PEa8g5gEQ&_nc_zt=23&_nc_ht=instagram.fric1-2.fna&_nc_gid=2b1CM3or5EgmK1K9DRcpGw&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQVqqDx17uRvgBuvutTQwPj6YEl1oYUd172aEoBc2m0Fkw&oe=6B2C775E"
+            "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/787957187_18556810027076368_5236078073976921300_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=Mzk3NDc4OTI2MTM0MDExNTYwNjE4NTU2ODEwMDI0MDc2MzY4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=ry7MwOFNdBIQ7kNvwEa_6xM&_nc_oc=AdqIyduDLohkmdvaA-MUV_fiQADt6u0Fnth5s1dNQRwiupa7VCUcMzEcGKhXA2ePZ0Eh_OtztW1I5eNOLDLPaNB6&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=H_fe4Z0yfgBU-KzuA78wGg&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQW6lDZkYkQhb9z4h_7wwcZ5Ju3oNOpMEsF7jbvOHpCY5g&oe=6B31BD5E"
           ],
           "handle": "sheridansirishpub",
           "raw": {
@@ -144,7 +145,7 @@
           "analysis": {
             "relevant": false,
             "events": [],
-            "windowMax": "2026-12-25"
+            "windowMax": "2026-12-29"
           }
         }
       ]
@@ -474,27 +475,27 @@
       "name": "Maniacs",
       "instagram": "https://www.instagram.com/bardamaniacs/",
       "handle": "bardamaniacs",
-      "fetchedAt": "2026-12-19T14:57:12.219Z",
+      "fetchedAt": "2026-12-23T16:25:17.804Z",
       "posts": [
         {
-          "id": "DgiZ8FtjFw6",
-          "caption": "É isso, dezembro é uma grande sexta-feira e tá na hora de você marcar aquela confraternização de fim de ano aqui no Bar da Maniacs.",
+          "id": "DhQWqwTFq19",
+          "caption": "Atenção, Maniacs! Temos novos horários de funcionamento a partir de 16/12. 🍺\nTerça a quinta: das 17h às 24h\nSexta: das 15h às 24h\nSábado: das 11h30 às 24h\nDomingo e segunda: fechado.\nJá salva esse post e manda pra galera que marca presença aqui no bar!\nFica de olho por aqui que também vamos divulgar nossos horários especiais de Natal e Ano Novo.",
           "mediaType": "Image",
-          "timestamp": "2026-12-04T19:00:09.000Z",
-          "permalink": "https://www.instagram.com/p/DgiZ8FtjFw6/",
+          "timestamp": "2026-12-22T15:16:38.000Z",
+          "permalink": "https://www.instagram.com/p/DhQWqwTFq19/",
           "images": [
-            "https://scontent-mia5-2.cdninstagram.com/v/t39.30808-6/933120676_1863756425753193_3620543271657237402_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDkwOTQ5NTc5NjM5MDk3MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=e1DBucOEIGIQ7kNvwHsyv2u&_nc_oc=Ado93spzctLopOIHRCPXRqglToDF5j-fkoJu5w2uChDe4A7fXS_GmM_GJWNj3wmHq968NnQQVGIt5KDdUFO9OrdE&_nc_zt=23&_nc_ht=scontent-mia5-2.cdninstagram.com&_nc_gid=Vude-oHKJT6X5qmF2mQ8Sw&_nc_ss=70789&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQU389uh_RRtxEXY3zS_M_WDJIknPWWkK6LsaL1fVcfaXg&oe=6B2C6AA9"
+            "https://scontent-atl3-2.cdninstagram.com/v/t39.30808-6/967200134_1888004006661768_8569372482213214201_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA1Nzg0Mjk1OTM2MTk0NDk1Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=x9ErDY208bAQ7kNvwE7sgrh&_nc_oc=AdoXJqTEKWhuUWMQnbLYZxPh8kRL7uSnZ24EWebi4A7umZT_YC66X9G_Qq1XNWFh5BnRxuUQqHzTay897BXlOKt5&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=mBp2588zcTfvnHlLsCZzGg&_nc_ss=70789&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQU90ojtbygkygnedbvODw5Mno3B9zO3vUdlKiocX1bD_Q&oe=6B31BA63"
           ],
           "handle": "bardamaniacs",
           "raw": {
             "ownerUsername": "bardamaniacs",
             "type": "Image",
-            "shortCode": "DgiZ8FtjFw6"
+            "shortCode": "DhQWqwTFq19"
           },
           "analysis": {
             "relevant": false,
             "events": [],
-            "windowMax": "2026-12-25"
+            "windowMax": "2026-12-29"
           }
         },
         {
@@ -504,7 +505,7 @@
           "timestamp": "2026-12-09T20:16:43.000Z",
           "permalink": "https://www.instagram.com/p/DgvarKajGIR/",
           "images": [
-            "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/935413989_1871566861638816_2255351645961523346_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODU3MTkwNTM1ODk3OTYwMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMi4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=xFuz5edeAQMQ7kNvwFKvGhG&_nc_oc=Adp-GJ8vpbwnMCSE1_hIAVGL-dQnIL_w7-rCIiIpNc8r-3RXzy-W_a52JhyWRXXhPZmupQMJi9xu9C0TWYViyxP9&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=T9pFnZI6uslKRJUk6JPvhg&_nc_ss=70789&_nc_ct=FQQlAhUILDwVCBUCJQQAAAA&oh=00_AQW_4R-5_4RCwhFRTCJTDfaOFfLjFEX1KkfoJH-lApEItw&oe=6B2C733F"
+            "https://instagram.flex2-1.fna.fbcdn.net/v/t39.30808-6/935413989_1871566861638816_2255351645961523346_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODU3MTkwNTM1ODk3OTYwMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=GoBV9QiXUyUQ7kNvwHM3IVI&_nc_oc=AdrCmmgJjjCgItRcVwijGAnOvUCWiqQ2DhuMNCQAMMX4xCczpsnOCjbTtXO_lUynvVo&_nc_zt=23&_nc_ht=instagram.flex2-1.fna&_nc_gid=OITrYPq4xw1HVRzW_B_LhA&_nc_ss=70b8c&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQX9bUy8l2YRGiTqBYgWf_hACatNwzJLZpfejqY6E2ALWQ&oe=6B31B93F"
           ],
           "handle": "bardamaniacs",
           "raw": {
@@ -515,28 +516,28 @@
           "analysis": {
             "relevant": false,
             "events": [],
-            "windowMax": "2026-12-25"
+            "windowMax": "2026-12-29"
           }
         },
         {
-          "id": "Dgk0BXEvAJp",
-          "caption": "E a chuva continua comparecendo! Então vamos adiar novamente a festa para domingo 13/dez…. Nos vemos em breve com muita Cerveja Boa 🍺",
-          "mediaType": "Image",
-          "timestamp": "2026-12-05T17:29:36.000Z",
-          "permalink": "https://www.instagram.com/p/Dgk0BXEvAJp/",
+          "id": "DhJWdY0jTNt",
+          "caption": "Vai passar no Bar da Maniacs entre o Natal e o Ano Novo? Confere os horários especiais de fim de ano.\n\n21, 22, 23, 28, 29 e 30/12: 17h às 24h.\n26/12 e 02/01: 11h às 24h.\n20, 24, 25, 27 e 31/12 e 01, 03 e 04/01: fechado.\n\nA partir de 05/01, voltamos aos horários normais. Manda pra quem tá combinando de vir com você! 🍺",
+          "mediaType": "Sidecar",
+          "timestamp": "2026-12-19T22:00:07.000Z",
+          "permalink": "https://www.instagram.com/p/DhJWdY0jTNt/",
           "images": [
-            "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/941310492_18123241961002009_8185743276732377716_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NTU4NzE1NzE5OTA5NDM3Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=dQTy1LZSh0UQ7kNvwFdLqCE&_nc_oc=AdpjFVECCbquYpf2iflviYg2LNLChRQqKBfh-SyXHadIU6z_4S71cLaEFarDzK-OyXqK-wxNwx_nDNEC-oc39n3z&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=qv3jrQ6wMlUlxJtmeDI6ig&_nc_ss=70b8c&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQXVQHxtEQJxS3q1OEDCpJOUeoPTYuHSuJ_a1OaYH_htaQ&oe=6B2C53D3"
+            "https://instagram.fcha1-1.fna.fbcdn.net/v/t39.30808-6/938650499_1883078933820942_1048259515968573478_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NTg3MTcwNDYxMzU5ODIwNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=q91Cz96FitUQ7kNvwGmfehG&_nc_oc=AdrneE-QGE93M04QBMshJNHKNDor4H4WZd9CfmlMm52rGWFsWTbagORt4GUJKmz2114&_nc_zt=23&_nc_ht=instagram.fcha1-1.fna&_nc_gid=W0NVVQzSf7CeLztmRkCECg&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQVhMnel7-xRCg0GV8OvJ9wdMaZh2M0_2eRAVQKyv_hUKw&oe=6B31B9FC"
           ],
           "handle": "bardamaniacs",
           "raw": {
             "ownerUsername": "bardamaniacs",
-            "type": "Image",
-            "shortCode": "Dgk0BXEvAJp"
+            "type": "Sidecar",
+            "shortCode": "DhJWdY0jTNt"
           },
           "analysis": {
             "relevant": false,
             "events": [],
-            "windowMax": "2026-12-25"
+            "windowMax": "2026-12-29"
           }
         }
       ]
@@ -574,98 +575,69 @@
       "name": "Distrito 1340",
       "instagram": "https://www.instagram.com/distrito.1340/",
       "handle": "distrito.1340",
-      "fetchedAt": "2026-12-19T14:58:02.344Z",
+      "fetchedAt": "2026-12-23T16:26:07.490Z",
       "posts": [
         {
-          "id": "DhGWr9oBpNU",
-          "caption": "❤️‍🔥 THE LAST DANCE DISTRITO 1340!\n\nDia 26/12, o Distrito prepara uma festa especial para reunir a galera, celebrar nossa trajetória e fazer muito barulho ao som de rock’n’roll!\n\nSerão 10 bandas, dois palcos, brindes, agradecimentos e muitas surpresas para dar ainda mais vida a essa despedida. Uma tarde e noite para cantar, brindar, dançar e celebrar cada momento! 🤘\n\n📅 26 DE DEZEMBRO A PARTIR DAS 14H\n🎟️ 1º lote a partir de R$ 25,00 – os valores aumentam a cada lote!\nGaranta seu ingresso pelo DiskIngressos (link na BIO) \n\n📍 R. Maj. Heitor Guimarães, 1130 – Campina do Siqueira, Curitiba/PR\n📞 Informações e Reservas: (41) 99222-1340\n\n#TheLastDance #Distrito1340 #RockCuritiba #AgendaMusicalCuritiba #ShowsEmCuritiba",
-          "mediaType": "Image",
-          "timestamp": "2026-12-18T22:25:04.000Z",
-          "permalink": "https://www.instagram.com/p/DhGWr9oBpNU/",
-          "images": [
-            "https://scontent-ord5-1.cdninstagram.com/v/t51.71878-15/958753561_4762762210653329_64737237167629442_n.png?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NTAyODI5MjYyNDIyNTEwOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTYzMi5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=83IxV3J503MQ7kNvwEcOQg1&_nc_oc=Ado1kzRxRWZ8ohWrlvFxYZ4d_x_4R-gqgcQ-6A92ZNov2gcuak0kr3kqETxSns5meCY&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=Ri00yE39oMKCeaNussD2_A&_nc_ss=70b8c&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQUY5Iu8tyKhcki3W9TNDsci4n4iBDpafbz8zuK6BOWokA&oe=6B2C6D7C"
-          ],
-          "handle": "distrito.1340",
-          "raw": {
-            "ownerUsername": "distrito.1340",
-            "type": "Image",
-            "shortCode": "DhGWr9oBpNU"
-          },
-          "analysis": {
-            "relevant": false,
-            "events": [],
-            "windowMax": "2026-12-25"
-          }
-        },
-        {
-          "id": "DhGsm7gB1WG",
-          "caption": "<�=% J� GARANTIU SEU INGRESSO PRA AMANH�?\n\nO JINGLE HELLS est� chegando e o Distrito 1340 vai ser o ponto de encontro de quem quer um Natal diferente: com guitarras, cerveja gelada e muito rock\u0019n\u0019roll!\n\n>\u0018 S�BADO 19/12 \u0013 A PARTIR DAS 17H\n\n<� 17h30 \u0013 Double Deck | Palco Garden\n<� 19h30 \u0013 Firecracker | Palco Garden\n=% 21h30 \u0013 Backstage Tributos | Palco Distrito\n=% 00h30 \u0013 Candyman Club | Palco Distrito\n\nDois palcos, quatro bandas e uma noite de rock ao vivo em Curitiba para curtir at� a madrugada!\n\n<�\u000f Ainda n�o comprou? Garanta seu ingresso pelo DiskIngressos, no link da BIO! N�o deixe para depois. Chame a galera e venha fazer parte dessa festa!\n\nAmanh� o Natal tem endere�o certo: PARTIU JINGLE HELLS! >\u0018\n\n=� R. Maj. Heitor Guimar�es, 1130 \u0013 Campina do Siqueira, Curitiba/PR\n=� Informa��es e Reservas: (41) 99222-1340\n\n#JingleHells #Distrito1340 #RockCuritiba #NatalRocknRoll #ShowsEmCuritiba",
+          "id": "DhQPKwSvZr_",
+          "caption": "🔥 THE LAST DANCE: UMA ÚLTIMA NOITE PARA FICAR NA HISTÓRIA!\n\nSábado vai ser uma noite pra reunir a galera e celebrar tudo o que o Distrito 1340 representou para o rock em Curitiba!\n\nCom muitas bandas ao vivo, dois palcos, muita música e uma despedida à altura de toda essa história. 🤘\n\nGaranta seu ingresso pelo DiskIngressos (link na bio)❤️‍🔥\nE PARTIU DISTRITO! 🤘🏻\n\n📍 R. Maj. Heitor Guimarães, 1130 – Campina do Siqueira, Curitiba/PR\n📞 Informações e Reservas: (41) 99222-1340\n\n#TheLastDance #Distrito1340 #RockCuritiba #ShowsEmCuritiba #RockAoVivo",
           "mediaType": "Video",
-          "timestamp": "2026-12-18T21:15:06.000Z",
-          "permalink": "https://www.instagram.com/p/DhGsm7gB1WG/",
+          "timestamp": "2026-12-22T14:12:02.000Z",
+          "permalink": "https://www.instagram.com/p/DhQPKwSvZr_/",
           "images": [
-            "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/958155002_18356682013251636_231783993620885032_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NTEyNDcwMzc2ODQzNDA1NDE4MzU2NjgyMDEwMjUxNjM2.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=GQZhWBw3t1kQ7kNvwEj9Nkk&_nc_oc=AdqK6p7jW7qey5PV-b4ywgkfw5g9S0Mh25qUmqXx45qtEKcPX9JBb4iUb-9dI7gbuDk&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=gb0H9a8hgslUDahONzAlXg&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQVe6iuqedD-0BbYe5Yxa_4noM7m3BTDJZ-J2wNA56Ddtg&oe=6B2C7F15"
+            "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/958164696_18357151855251636_4045882122416506461_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NzgwOTk3NDAwNzI3NDIzOTE4MzU3MTUxODUyMjUxNjM2.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=8bVRyqRms7IQ7kNvwGHSMXq&_nc_oc=AdoQtjR6jMMaKmSvkIO9kyHPhLuxuyBEOCqXDgBVDnpRREFMcOvqnixFDEGMiaG1l_c&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=-sPGgKmvkbqOhBP6Z2e4xA&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQUCu5EPUDjH7Gy1OPb0JplBlB-iRdlqtnzkLYezCT1oJA&oe=6B31D85B"
           ],
           "handle": "distrito.1340",
           "raw": {
             "ownerUsername": "distrito.1340",
             "type": "Video",
-            "shortCode": "DhGsm7gB1WG"
-          },
-          "analysis": {
-            "relevant": true,
-            "events": [
-              {
-                "date": "2026-12-19",
-                "title": "Double Deck",
-                "start_time": "17:30:00.000Z",
-                "confidence": "high",
-                "evidence": "17h30 Double Deck | Palco Garden"
-              },
-              {
-                "date": "2026-12-19",
-                "title": "Firecracker",
-                "start_time": "19:30:00.000Z",
-                "confidence": "high",
-                "evidence": "19h30 Firecracker | Palco Garden"
-              },
-              {
-                "date": "2026-12-19",
-                "title": "Backstage Tributos",
-                "start_time": "21:30:00.000Z",
-                "confidence": "high",
-                "evidence": "21h30 Backstage Tributos | Palco Distrito"
-              },
-              {
-                "date": "2026-12-19",
-                "title": "Candyman Club",
-                "start_time": "00:30:00.000Z",
-                "confidence": "high",
-                "evidence": "00h30 Candyman Club | Palco Distrito"
-              }
-            ],
-            "windowMax": "2026-12-25"
-          }
-        },
-        {
-          "id": "DhIYqVJHDeO",
-          "caption": "🎅🔥 É HOJE! \nE ele vem acompanhado do seu duende, porque até o bom velhinho já entrou no clima do rock! 🤘\n\nA partir das 17h, começa o JINGLE HELLS, O NATAL QUE SÓ O DISTRITO 1340 TEM!\n\n🎸 PALCO GARDEN\n17h30 – Double Deck\n19h30 – Firecracker\n\n🔥 PALCO DISTRITO\n21h30 – Backstage Tributos\n00h30 – Candyman Club\n\n🎟️ Ainda dá tempo de garantir seu ingresso pelo DiskIngressos (link na BIO)! \nChame a galera e venha curtir o Natal mais rock’n’roll de Curitiba!\n\n PARTIU JINGLE HELLS! 🤘\n\n📍 R. Maj. Heitor Guimarães, 1130 – Campina do Siqueira, Curitiba/PR\n📞 Informações e Reservas: (41) 99222-1340\n\n#JingleHells #Distrito1340 #RockCuritiba #NatalRocknRoll #AgendaMusicalCuritiba",
-          "mediaType": "Image",
-          "timestamp": "2026-12-19T13:00:08.000Z",
-          "permalink": "https://www.instagram.com/p/DhIYqVJHDeO/",
-          "images": [
-            "https://scontent-iad3-1.cdninstagram.com/v/t39.99422-6/941147842_1491192283137153_6095987049234626119_n.png?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NTU5OTkyNjQ4Mjg0MzUzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTUzNi5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=mdjkLVzEcpAQ7kNvwG3Vum0&_nc_oc=AdorqtmyZyxGuWpQYSIHVB_PmDFlkLzmypBEAgXIzFy1Lgxh6H6vA2K6ObOdsHGdIio&_nc_zt=14&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=oxjMO10_d3AKwbwUvNlugA&_nc_ss=70389&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQVIRpXnwrtH0HcfoIv-GfaUKd-OIa81XfiUXUPMpALAnA&oe=6B2C788E"
-          ],
-          "handle": "distrito.1340",
-          "raw": {
-            "ownerUsername": "distrito.1340",
-            "type": "Image",
-            "shortCode": "DhIYqVJHDeO"
+            "shortCode": "DhQPKwSvZr_"
           },
           "analysis": {
             "relevant": false,
             "events": [],
-            "windowMax": "2026-12-25"
+            "windowMax": "2026-12-29"
+          }
+        },
+        {
+          "id": "DhQROIQvY3Q",
+          "caption": "🏍️🔥 PAPAI NOEL CHEGOU DE MOTO… E TROUXE UMA MÁQUINA DE RESPEITO!\n\nSe você estava esperando um sinal para trocar de moto, talvez seja esse! 😎\n\nNa EVO Motorcycles tem uma Triumph Scrambler 400 X esperando por quem curte personalidade, estilo e aventura sobre duas rodas.\n\nE o melhor: uma condição especial para você fechar negócio! 🎅\n\nNão deixe essa oportunidade passar. Chame a EVO, consulte as condições e venha conhecer essa máquina de perto!\n\n📍 R. Maj. Heitor Guimarães, 1130 – Campina do Siqueira, Curitiba/PR 🌐 www.evomotorcycles.com.br 📲 @evomotorcycles\n\n#EVOMotorcycles #TriumphScrambler400X #MotosPremium #MotosCuritiba #Distrito1340",
+          "mediaType": "Video",
+          "timestamp": "2026-12-22T14:29:39.000Z",
+          "permalink": "https://www.instagram.com/p/DhQROIQvY3Q/",
+          "images": [
+            "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/958335493_18357153088251636_4468039946051165763_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NzgxOTAwMTk5NDk3MjYyNDE4MzU3MTUzMDg1MjUxNjM2.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEyOTAuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzLiFBYkNRcEFOV2ZvVyJ9&_nc_ohc=P3qwCy0L-rMQ7kNvwGP5C1k&_nc_oc=Adq3EaVZ063X4QJtFYyf-fjy8FTTHJA_szNpQExr6s3uEEgNy4ZHDepUCaF5_3KW_Go&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=bZed8jidPKazIj5FSKE1BA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQX7WPB0xXUlEOsiHwrJiEhP-k7jNTy6b69xDc_N_qpKMw&oe=6B31D140"
+          ],
+          "handle": "distrito.1340",
+          "raw": {
+            "ownerUsername": "distrito.1340",
+            "type": "Video",
+            "shortCode": "DhQROIQvY3Q"
+          },
+          "analysis": {
+            "relevant": false,
+            "events": [],
+            "windowMax": "2026-12-29"
+          }
+        },
+        {
+          "id": "DhSn_HUBZr3",
+          "caption": "=% N�O � S� MAIS UMA FESTA. � A �LTIMA DO DISTRITO 1340!\n\nNeste s�bado, 26/12, a gente aumenta o volume pela �ltima vez! Uma despedida que merece casa cheia, guitarra no talo e todo mundo junto nessa celebra��o! >\u0018\n\n<� 10 BANDAS | 2 PALCOS | SUPER JAM | BANDAS SURPRESAS\n\n=� S�bado, a partir das 14h!\n\n<�\u000f Garanta seu ingresso pelo DiskIngressos (link na BIO)\n\nN�o deixe para depois. N�o vai ter outra oportunidade de viver uma festa no Distrito 1340.\n\nTHE LAST DANCE. O �LTIMO BRINDE. O �LTIMO ROCK. A GENTE SE ENCONTRA L�! =%\n\n=� R. Maj. Heitor Guimar�es, 1130 \u0013 Campina do Siqueira, Curitiba/PR\n=� Informa��es e Reservas: (41) 99222-1340\n\n#TheLastDance #Distrito1340 #RockCuritiba #ShowsEmCuritiba #RockAoVivo",
+          "mediaType": "Video",
+          "timestamp": "2026-12-23T12:28:36.000Z",
+          "permalink": "https://www.instagram.com/p/DhSn_HUBZr3/",
+          "images": [
+            "https://scontent-lax3-1.cdninstagram.com/v/t51.82787-15/958463441_18357272743251636_6024905338811584609_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA1ODQ4MjA3NTIwNzMxMDA3MTE4MzU3MjcyNzQ2MjUxNjM2.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=2aEgQp84-1gQ7kNvwHrdysL&_nc_oc=AdqXBZjTveqeYBdvhpowgPqIvCv0ZuoXHJy9O8YYcCdB_jpN_-G6sws4yP1XcpJpYOg&_nc_zt=23&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_gid=T03lgho2mlf2u0FnNi18ZA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQU1xCVqdcB93x7phABERNNwghRenDlQJjI_AEpj0fxEvA&oe=6B31E49B"
+          ],
+          "handle": "distrito.1340",
+          "raw": {
+            "ownerUsername": "distrito.1340",
+            "type": "Video",
+            "shortCode": "DhSn_HUBZr3"
+          },
+          "analysis": {
+            "relevant": false,
+            "events": [],
+            "windowMax": "2026-12-29"
           }
         }
       ]
@@ -777,8 +749,29 @@
       "name": "Dobrucki",
       "instagram": "https://www.instagram.com/dobruckibar/",
       "handle": "dobruckibar",
-      "fetchedAt": "2026-12-19T14:58:37.381Z",
+      "fetchedAt": "2026-12-23T16:26:52.903Z",
       "posts": [
+        {
+          "id": "DUDtRb1jiZN",
+          "caption": "🎧 WALKMAN \nSábado, a partir das 16h, o Dobrucki vira uma máquina do tempo do rock🤘 Uma programação completa para você curtir do começo ao fim.\n\n✨ Música, nostalgia e diversão a tarde e a noite toda.\n\n🎶ATRAÇÕES 🎸\n@candymanclub\n@bandaradiovinil\n@djmauriciao\n@djac_adriano_costa\n@djsantiago_eventos\n\n📅 Sábado 31 de janeiro\n⏰ Início 16h\n📍 Baltazar Carrasco dos Reis, 1090\n📱 Reservas: 41 98860-1714 - Whatsapp\n\n#Dobrucki #FestaAnos80 #Flashback #BoaMúsica Anos80",
+          "mediaType": "Sidecar",
+          "timestamp": "2026-01-28T14:35:54.000Z",
+          "permalink": "https://www.instagram.com/p/DUDtRb1jiZN/",
+          "images": [
+            "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/621996862_18551047372000118_8010022752748582820_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=MzgyMDA5NDkxNDE5ODEzMDkzMA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&_nc_aid=0&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNzAwLnNkci5yZWd1bGFyX3Bob3RvLkMyLiFBYkNRdDdrSFZnRyJ9&_nc_ohc=XAAHrV7EQigQ7kNvwHAtjEc&_nc_oc=AdoyWDYMTqibaWzEjqIcjZR-Dq1LtOIxkZnbLDK1B68b82AOwQOOhVYK66TJ589NwgM&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=dj8gE1ytnanxQ3WynjJ6cw&_nc_ss=70b8c&_nc_ct=FQQlFBUILDwVCBUCJQQAAAA&oh=00_AQXD1iIGXa8NmrXJzug-YrKtfI-jfrkZYrs4O3uWpT8I7w&oe=6B31B9DA"
+          ],
+          "handle": "dobruckibar",
+          "raw": {
+            "ownerUsername": "dobruckibar",
+            "type": "Sidecar",
+            "shortCode": "DUDtRb1jiZN"
+          },
+          "analysis": {
+            "relevant": false,
+            "events": [],
+            "windowMax": "2026-12-29"
+          }
+        },
         {
           "id": "DVhP9BEiR6D",
           "caption": "Sábado tem @candymanclub trazendo para o palco toda a energia e nostalgia dos anos 80 e 90, em um show vibrante, cheio de clássicos que marcaram gerações e fizeram história nas pistas. Prepare-se para cantar, dançar e reviver os maiores hits de uma década inesquecível.\n\nReúna os amigos e venha curtir uma verdadeira viagem musical pelos anos 80 e 90. 🕺🎶\n\nATRAÇÕES:\n🎸 Candyman Club\n🎤 Minha Banda é uma Festa\n🎶 Hus Cage\n🎧 Abertura com DJ Adriano\n\nABERTURA 15h00\n\n#dobruckibar #dobrucki #anos80 #musicaaovivo #barescuritiba",
@@ -786,7 +779,7 @@
           "timestamp": "2026-03-05T22:28:19.000Z",
           "permalink": "https://www.instagram.com/p/DVhP9BEiR6D/",
           "images": [
-            "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/641759690_18564449611000118_8338346318577898829_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=Mzg0NjQyMzY4Mjg4NTQ2MzcwNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&_nc_aid=0&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA2NC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXZrcnM5Z0cifQ%3D%3D&_nc_ohc=8KkHcS8SboAQ7kNvwEH_4PO&_nc_oc=Adr1cW0dPVvzV-y_B9y97wUV634W8QPTyuUnO5WhzqfcYmugHSJ2bZlvb3c8TfoS-h0&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=B3VROdxwuHKMMH3KCBTnng&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQX9X0P1x9WXbRLSU4rqxQmXhxDA6A9Xcxf5kwKkXW_xEA&oe=6B2C75DC"
+            "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/641759690_18564449611000118_8338346318577898829_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=Mzg0NjQyMzY4Mjg4NTQ2MzcwNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&_nc_aid=0&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA2NC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXZrcnM5Z0cifQ%3D%3D&_nc_ohc=hc3_StQdfO8Q7kNvwEG4ejC&_nc_oc=AdoJ1xOWNPU8H96jZ8zYb2IUfQQ6Eczjwi8YSRYGp7C6_nf77JUbq7QYIQdDSSNjzWPMUGEzGG3xtC1oMMr6RBTk&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=81aJeELH32iq8RpK4ys-qQ&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQUJr8ErH6x8-bECCqnnuFXLt5pxwSmeVQAzldr0dL12oA&oe=6B31BBDC"
           ],
           "handle": "dobruckibar",
           "raw": {
@@ -797,7 +790,7 @@
           "analysis": {
             "relevant": false,
             "events": [],
-            "windowMax": "2026-12-25"
+            "windowMax": "2026-12-29"
           }
         },
         {
@@ -807,7 +800,7 @@
           "timestamp": "2026-02-17T13:09:01.000Z",
           "permalink": "https://www.instagram.com/p/DU3DOpdjit3/",
           "images": [
-            "https://scontent-lga3-2.cdninstagram.com/v/t51.82787-15/629217561_18558510928000118_8019458908232669090_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzgzNDU0Njk1NTg2NzgwODM4OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&_nc_aid=0&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNzAwLnNkci5yZWd1bGFyX3Bob3RvLkMzLiFBYkNRdDdrSFZnRyJ9&_nc_ohc=qiy7FBLdBSIQ7kNvwE_4vn6&_nc_oc=AdrYJwhgXu3nsqew4xXN0VkUo1zD3GiX-6fPOgTG1N7xiVMX_1PURJD0bj6lvnxj0fGYA1Qf5aNdWCp6PfoJ_ngM&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=Ipqsn_YMW-T_jBrCsQg2MQ&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXniYfgIP7Sw1b-dqiHaI6k43S1Z5wU7C8khEWQPX3LsA&oe=6B2C7446"
+            "https://scontent-hou1-1.cdninstagram.com/v/t51.82787-15/629217561_18558510928000118_8019458908232669090_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzgzNDU0Njk1NTg2NzgwODM4OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&_nc_aid=0&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNzAwLnNkci5yZWd1bGFyX3Bob3RvLkMzLiFBYkNRdDdrSFZnRyJ9&_nc_ohc=RLAoPpBbZd8Q7kNvwF_7DVJ&_nc_oc=AdoEq0qro3AGRITJB2Vm-JJturxHJWN2mpmP_C6UvnSf50v89WbufSGNwxWtbH31ZGZOpgljoBe3qT-VCgAFNVtn&_nc_zt=23&_nc_ht=scontent-hou1-1.cdninstagram.com&_nc_gid=jxqbAwDWR3leyIXKMhNdxA&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQWZGcRZhBot7q7WCiZPg1vhd_X7p1j_XhYm7rjGF16KfQ&oe=6B31BA46"
           ],
           "handle": "dobruckibar",
           "raw": {
@@ -819,35 +812,14 @@
             "relevant": true,
             "events": [
               {
-                "date": "2026-12-19",
+                "date": "2026-12-26",
                 "title": "Música ao vivo",
                 "start_time": null,
-                "confidence": "low",
-                "evidence": "todos os sábados"
+                "confidence": "high",
+                "evidence": "tem Dobrucki todos os sábados"
               }
             ],
-            "windowMax": "2026-12-25"
-          }
-        },
-        {
-          "id": "DUDtRb1jiZN",
-          "caption": "🎧 WALKMAN \nSábado, a partir das 16h, o Dobrucki vira uma máquina do tempo do rock🤘 Uma programação completa para você curtir do começo ao fim.\n\n✨ Música, nostalgia e diversão a tarde e a noite toda.\n\n🎶ATRAÇÕES 🎸\n@candymanclub\n@bandaradiovinil\n@djmauriciao\n@djac_adriano_costa\n@djsantiago_eventos\n\n📅 Sábado 31 de janeiro\n⏰ Início 16h\n📍 Baltazar Carrasco dos Reis, 1090\n📱 Reservas: 41 98860-1714 - Whatsapp\n\n#Dobrucki #FestaAnos80 #Flashback #BoaMúsica Anos80",
-          "mediaType": "Sidecar",
-          "timestamp": "2026-01-28T14:35:54.000Z",
-          "permalink": "https://www.instagram.com/p/DUDtRb1jiZN/",
-          "images": [
-            "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/621996862_18551047372000118_8010022752748582820_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=MzgyMDA5NDkxNDE5ODEzMDkzMA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&_nc_aid=0&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNzAwLnNkci5yZWd1bGFyX3Bob3RvLkMzLiFBYkNRdDdrSFZnRyJ9&_nc_ohc=Ztq-XXpMAA8Q7kNvwG6etXk&_nc_oc=AdqaaCtAl7U-k-1fHjYWAPMeSloW9Ekz7e5e5kDwaCi6A5SPvuGXu9NJpG8v36GsiLI&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&_nc_gid=3FigOYpB-oTZuYbL7pR0Vg&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXnr15L4VDVf2Wx5e7qDprXM4NyFN-mbiQnZ_k0bYUNBg&oe=6B2C73DA"
-          ],
-          "handle": "dobruckibar",
-          "raw": {
-            "ownerUsername": "dobruckibar",
-            "type": "Sidecar",
-            "shortCode": "DUDtRb1jiZN"
-          },
-          "analysis": {
-            "relevant": false,
-            "events": [],
-            "windowMax": "2026-12-25"
+            "windowMax": "2026-12-29"
           }
         }
       ]
@@ -857,42 +829,64 @@
       "name": "Tork n' Roll",
       "instagram": "https://www.instagram.com/torkandroll/",
       "handle": "torkandroll",
-      "fetchedAt": "2026-12-19T14:58:58.725Z",
+      "fetchedAt": "2026-12-23T16:27:51.567Z",
       "posts": [
         {
-          "id": "DhGsitMR2W2",
-          "caption": "😎SECA BARRIL 2026 \nEntrada gratuita e muito rock nacional + flash back\n\n20.12 BANDAS\n19h00 RADIO VINIL \n21h30 DELOREAN\n\n🎟🍺Garanta já seu voucher gratuito no site da Compre Ingressos e ganhe um chopp pilsen cortesia\n\nhttps://compreingressos.com.br/evento/2012-seca-barril-2026\n \nAtendimento 18h as 00h\n\n📍 *TORK AND ROLL*\nO maior bar de rock da América Latina!",
-          "mediaType": "Video",
-          "timestamp": "2026-12-18T21:23:59.000Z",
-          "permalink": "https://www.instagram.com/p/DhGsitMR2W2/",
+          "id": "DhRiYauoDNJ",
+          "caption": "No dia 26.12.26, venha curtir a energia das bandas:\nMTX MOFIRE (Tributo CBJR) + O BROWN (Tributo CBJR)\n\nVEDA ANTECIPADA na Compre Ingressos e ganhe um chopp pilsen cortesia\nhttps://compreingressos.com.br/evento/2612-sabado-tork\n\n \nAtendimento das 20h às 03h.\n\n📍 *TORK AND ROLL*\nO maior bar de rock da América Latina!",
+          "mediaType": "Sidecar",
+          "timestamp": "2026-12-23T02:18:13.000Z",
+          "permalink": "https://www.instagram.com/p/DhRiYauoDNJ/",
           "images": [
-            "https://scontent-den2-1.cdninstagram.com/v/t51.71878-15/958183139_1615498566999304_1644359471786544637_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NTEyNDQxMzUyNjc5NTcwMjI0MDk1NjYzMTMxMTE5Nzc%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=clZKCQ_RO_MQ7kNvwGDu2pj&_nc_oc=AdomoRkuH_M867unmyTscl7LhLDcTRS374ZFsg0Mzdyh8A32IHSIRqu0AxQ6Vva7RLREnDVFY1xnJxZQHlZs8Aof&_nc_zt=23&_nc_ht=scontent-den2-1.cdninstagram.com&_nc_gid=eKYUW9CaCMG_ZyhCDTDgFA&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQXWGv4atFSJ97Lgf3gm4JrQHQDycaEOO-hdZlxi_uYgFA&oe=6B2C75FA"
+            "https://scontent-ord5-2.cdninstagram.com/v/t51.71878-15/968995790_1172041735575748_5206818483328267033_n.png?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA1ODE3NTY4OTk4NjQ4Nzg4Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=6nwtMR-SSX4Q7kNvwHc5x2T&_nc_oc=AdqXaR72Yy5IgqQUcG-uxoCkS8zIkCcC--b2igiiVbJo9ccDLQCTtqZJP2Nkn0kDe08&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=mF9V_Vv6RDJUs_AKQlDC_w&_nc_ss=70b8c&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQUXSjgRhXjW1Xban4x5k_ECjg2BbjjGSarD_M_KTXoymA&oe=6B31BE34"
           ],
           "handle": "torkandroll",
           "raw": {
             "ownerUsername": "torkandroll",
-            "type": "Video",
-            "shortCode": "DhGsitMR2W2"
+            "type": "Sidecar",
+            "shortCode": "DhRiYauoDNJ"
           },
           "analysis": {
             "relevant": true,
             "events": [
               {
-                "date": "2026-12-20",
-                "title": "Seca Barril - Radio Vinil",
-                "start_time": "19:00:00-03:00",
+                "date": "2026-12-26",
+                "title": "MTX Mofire + O Brown",
+                "start_time": "20:00:00-03:00",
                 "confidence": "high",
-                "evidence": "20.12 BANDAS 19h00 RADIO VINIL"
-              },
-              {
-                "date": "2026-12-20",
-                "title": "Seca Barril - Delorean",
-                "start_time": "21:30:00-03:00",
-                "confidence": "high",
-                "evidence": "21h30 DELOREAN"
+                "evidence": "No dia 26.12.26... MTX MOFIRE + O BROWN"
               }
             ],
-            "windowMax": "2026-12-25"
+            "windowMax": "2026-12-29"
+          }
+        },
+        {
+          "id": "DhS42MgIN70",
+          "caption": "ÚLTIMO DIA DE 2026 NO TORK.\nAproveite, por que depois Só em 2027\nEntrada gratuita, com diversão para você!\n\nNo dia 27.12.26, venha curtir a energia das bandas:\nDOUBLE DECK + FLASH N BACK\n\nGaranta já seu voucher gratuito no site da Compre Ingressos e ganhe um chopp pilsen cortesia\n\n📍 TORK AND ROLL\nO maior bar de rock da América Latina!\n\n🎟️ Garanta sua entrada pelo site Compre Ingressos!\nhttps://compreingressos.com.br/evento/2712-saideira-2026\n\n🕗 Atendimento: das 19h às 01h.",
+          "mediaType": "Sidecar",
+          "timestamp": "2026-12-23T14:53:46.000Z",
+          "permalink": "https://www.instagram.com/p/DhS42MgIN70/",
+          "images": [
+            "https://instagram.fagc1-1.fna.fbcdn.net/v/t51.71878-15/970780961_1173817902038111_9086474597814971727_n.png?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA1ODU1NDQ4NzIwMjU3NDUwNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=I5058JIQ_eEQ7kNvwEHGXfq&_nc_oc=Adov06fIQMp-5A-9XhqLCK9R3MjjYh-_6iBpwUPNdQsm-f9IcUA50kXj5M_8EZ4mL8V2fs0hJXk-IZKwJj94LNdv&_nc_zt=23&_nc_ht=instagram.fagc1-1.fna&_nc_gid=H4JUEXnwszToaEod-FgJ4A&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXQdBsSd-_uXafGG3ISw_307bITXo_Vew-7EXhDTBv40A&oe=6B31D34B"
+          ],
+          "handle": "torkandroll",
+          "raw": {
+            "ownerUsername": "torkandroll",
+            "type": "Sidecar",
+            "shortCode": "DhS42MgIN70"
+          },
+          "analysis": {
+            "relevant": true,
+            "events": [
+              {
+                "date": "2026-12-27",
+                "title": "Double Deck + Flash N Back",
+                "start_time": "19:00:00.000Z",
+                "confidence": "high",
+                "evidence": "No dia 27.12.26... DOUBLE DECK + FLASH N BACK"
+              }
+            ],
+            "windowMax": "2026-12-29"
           }
         }
       ]
@@ -990,56 +984,85 @@
       "name": "Seb's Rock Bar",
       "instagram": "https://www.instagram.com/sebas_rock_bar/",
       "handle": "sebas_rock_bar",
-      "fetchedAt": "2026-12-19T14:59:44.894Z",
+      "fetchedAt": "2026-12-23T16:29:00.064Z",
       "posts": [
         {
-          "id": "DhAta1xq-SG",
-          "caption": ">\u0018 S�bado, dia 19 de dezembro, o Sebas Rock Bar apresenta uma noite especial em homenagem aos grandes gigantes da hist�ria do rock mundial!\n\nSer�o tr�s grandes bandas em uma �nica noite, celebrando os cl�ssicos que marcaram gera��es!\n\n=% TINTO SECO \u0013 Tributo � Sant�ssima Trindade do Rock: Led Zeppelin, Deep Purple e Black Sabbath + AC/DC.\n\n=% THE SHADETTES \u0013 Nazareth Cover.\n\n=% MADE IN CWB \u0013 Iron Maiden Cover.\n\nPROGRAMA��O:\n\n\" 19h \u0013 Abertura da casa\n\" 21h \u0013 The Shadettes\n\" 23h \u0013 Tinto Seco\n\" 01h \u0013 Made in CWB\n\" 03h \u0013 Encerramento da casa\n\n<�\u000f Entrada: R$ 30,00 por pessoa.\n=� Informa��es e reservas pelo WhatsApp: (41) 99916-1134.\n\nPrepare-se para uma noite de muito rock, grandes cl�ssicos e energia do in�cio ao fim!\n\nNos encontramos no Sebas Rock Bar! >\u0018",
+          "id": "DhQJ_zixwGA",
+          "caption": "Neste s�bado, dia 26 de dezembro, o Sebas Rock Bar encerra o ano com chave de ouro! Uma grande festa com as bandas Backstage, Silvermoon e Delorean.\n\nPROGRAMA��O:\n\n�\u000f 19h \u0013 Abertura da casa\n�\u000f 21h \u0013 Delorean \n�\u000f 23h \u0013 Silvermoon \n�\u000f 01h \u0013 Backstage \n�\u000f 03h \u0013 Encerramento da casa\n\n<�\u000f Entrada: R$ 30,00 por pessoa.\n\n=� Informa��es, reservas e ingressos antecipados via WhatsApp: (41) 99916-1134.",
           "mediaType": "Video",
-          "timestamp": "2026-12-16T13:28:00.000Z",
-          "permalink": "https://www.instagram.com/p/DhAta1xq-SG/",
+          "timestamp": "2026-12-22T13:26:22.000Z",
+          "permalink": "https://www.instagram.com/p/DhQJ_zixwGA/",
           "images": [
-            "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/958369966_18460119832132997_787156061300978880_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzQzOTQyMTE3NDUwNjYzMDE4NDYwMTE5ODI5MTMyOTk3.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEyOTAuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzLiFBYkNRcEFOV2ZvVyJ9&_nc_ohc=i-Obz3fgsNIQ7kNvwFPSbv_&_nc_oc=AdoGd5A21bwwR__eya0MZwIUuJX837N0nIFBI01hndnMSHbqOZifcRCAW96LedUhLaWmw8iiTCHeWSZC86bUJMPd&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=NGtsX5HC_Q78gpnq0nSQtw&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQVM-2p4_NT_TGVZkRym0lzx1aL3fzifSYvdyHfjPobovQ&oe=6B2C7ADF"
+            "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/976800751_18460974553132997_8178196772407302597_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA1Nzc4NzIzMTM1MDc1MTYxNjE4NDYwOTc0NTQ3MTMyOTk3.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEyOTAuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzLiFBYkNRcEFOV2ZvVyJ9&_nc_ohc=Zfjr0VgfsPcQ7kNvwGDW14t&_nc_oc=AdpJ3wKJ1NkpEatKRUgnB9ND4JUzcx4a4IWiqT8QDYTlOvh1GnMwDrihjIImu7hXGkSareve8dkfXrGYAEm1NLqT&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=g_kIwd4KWiLNx1wnzhb_1Q&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQU1WuANQTu_tNaFGazeVyVulMWzurS24rD4mfJnjNJ0lw&oe=6B31C63A"
           ],
           "handle": "sebas_rock_bar",
           "raw": {
             "ownerUsername": "sebas_rock_bar",
             "type": "Video",
-            "shortCode": "DhAta1xq-SG"
+            "shortCode": "DhQJ_zixwGA"
+          },
+          "analysis": {
+            "relevant": false,
+            "events": [],
+            "windowMax": "2026-12-29"
+          }
+        },
+        {
+          "id": "DhQG8nORYtx",
+          "caption": "Neste s�bado, dia 26 de dezembro, o Sebas Rock Bar encerra o ano com chave de ouro! Uma grande festa com as bandas Backstage, Silvermoon e Delorean.\n\nPROGRAMA��O:\n\n�\u000f 19h \u0013 Abertura da casa\n�\u000f 21h \u0013 Delorean \n�\u000f 23h \u0013 Silvermoon \n�\u000f 01h \u0013 Backstage \n�\u000f 03h \u0013 Encerramento da casa\n\n<�\u000f Entrada: R$ 30,00 por pessoa.\n\n=� Informa��es, reservas e ingressos antecipados via WhatsApp: (41) 99916-1134.",
+          "mediaType": "Video",
+          "timestamp": "2026-12-22T12:59:36.000Z",
+          "permalink": "https://www.instagram.com/p/DhQG8nORYtx/",
+          "images": [
+            "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/961965622_18460970980132997_119978546017164855_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA1Nzc3MzgxNzgyMzg1NzUyMTE4NDYwOTcwOTc3MTMyOTk3.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEyOTAuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzLiFBYkNRcEFOV2ZvVyJ9&_nc_ohc=EToyfI61_XoQ7kNvwGoeNWn&_nc_oc=AdqE_vEzF5DvnhD2bbAfpJRWEUzkJuABHfL02ktG47Z6Noe0y8nQeTglesmPsTe3826lkCkTTilpGdE3x2M22mRQ&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=F8AM0MprJCsirynj-vbalg&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQX0y5Qomcf4tI6lEf45rVMOV8wq2dqvWUcTEmRhHlD_Tw&oe=6B31B821"
+          ],
+          "handle": "sebas_rock_bar",
+          "raw": {
+            "ownerUsername": "sebas_rock_bar",
+            "type": "Video",
+            "shortCode": "DhQG8nORYtx"
           },
           "analysis": {
             "relevant": true,
             "events": [
               {
-                "date": "2026-12-19",
-                "title": "Tinto Seco, The Shadettes e Made in CWB",
-                "start_time": "19:00:00.000Z",
+                "date": "2026-12-26",
+                "title": "Backstage, Silvermoon e Delorean",
+                "start_time": "19:00:00-03:00",
                 "confidence": "high",
-                "evidence": "Sábado, dia 19 de dezembro"
+                "evidence": "Neste sábado, dia 26 de dezembro... 19h Abertura da casa"
               }
             ],
-            "windowMax": "2026-12-25"
+            "windowMax": "2026-12-29"
           }
         },
         {
-          "id": "DhGdUuCRrgp",
-          "caption": "UMA LENDA DO ROCK MERECE SER CELEBRADA!\n\nHá 31 anos, o Aqualung Bar escreve sua história no Boqueirão, mantendo viva a essência do rock’n’roll, atravessando gerações, formando amizades e abrindo espaço para músicos e bandas da nossa cidade.\n\nMais do que um bar, o Aqualung é parte da memória afetiva de Curitiba. Uma lenda e um dos grandes pilares da cultura rock do nosso bairro, o Boqueirão.\n\nPara nós, do Sebas Rock Bar, é uma honra abrir as nossas portas para receber essa celebração.\n\nNo domingo, 17 de janeiro, vamos celebrar não apenas um aniversário, mas o legado de uma casa que merece todo o nosso respeito e admiração.\n\nDuas histórias. Uma paixão. Um bairro que respira rock.\n\nVida longa ao Aqualung Bar!\nVida longa ao rock’n’roll!\n\n📅 Domingo, 17 de janeiro de 2027\n📍 Sebas Rock Bar – Rua Anne Frank, 3644 – Boqueirão, Curitiba.\n\nEm breve, mais informações sobre essa grande celebração.",
+          "id": "DhQIa6CxKqx",
+          "caption": "Neste s�bado, dia 26 de dezembro, o Sebas Rock Bar encerra o ano com chave de ouro! Uma grande festa com as bandas Backstage, Silvermoon e Delorean.\n\nPROGRAMA��O:\n\n�\u000f 19h \u0013 Abertura da casa\n�\u000f 21h \u0013 Delorean \n�\u000f 23h \u0013 Silvermoon \n�\u000f 01h \u0013 Backstage \n�\u000f 03h \u0013 Encerramento da casa\n\n<�\u000f Entrada: R$ 30,00 por pessoa.\n\n=� Informa��es, reservas e ingressos antecipados via WhatsApp: (41) 99916-1134.",
           "mediaType": "Video",
-          "timestamp": "2026-12-18T19:02:38.000Z",
-          "permalink": "https://www.instagram.com/p/DhGdUuCRrgp/",
+          "timestamp": "2026-12-22T13:12:37.000Z",
+          "permalink": "https://www.instagram.com/p/DhQIa6CxKqx/",
           "images": [
-            "https://scontent-phl2-1.cdninstagram.com/v/t51.82787-15/958339612_18460460476132997_5555339109166338409_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NTA1NzQ4MTY2MjM4MDA3MzE4NDYwNDYwNDczMTMyOTk3.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEyOTAuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzLiFBYkNRcEFOV2ZvVyJ9&_nc_ohc=UVQMDsI4Tp4Q7kNvwFkhofw&_nc_oc=AdqGhd5KpqB0S7_EnwyTzj4DvxF2NHKBqo67T5h1-3-9FHhSV7He-1JReK5EsAFBwcs&_nc_zt=23&_nc_ht=scontent-phl2-1.cdninstagram.com&_nc_gid=kvqlBGmLIDz-oeJ8mvtX9g&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQW7U-Owi6Bkdl0RfbHuO8Tr8Uc3byKcg0jWMOyACJALKw&oe=6B2C64DD"
+            "https://scontent-dfw6-1.cdninstagram.com/v/t51.82787-15/961679439_18460972747132997_9046767693365496962_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA1Nzc4MDI5NzY2Mjc2OTg0MTE4NDYwOTcyNzUwMTMyOTk3.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEyOTAuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzLiFBYkNRcEFOV2ZvVyJ9&_nc_ohc=2gqFXajMS54Q7kNvwEcW5yl&_nc_oc=AdrpEzrfvJM0BznQh6p5VGFiG12wIWTuGTZrXeJFjdqkhykq7-8HJNoj5yyBqH6Fw1mrjvYCCAKxrdEjo4w7iMda&_nc_zt=23&_nc_ht=scontent-dfw6-1.cdninstagram.com&_nc_gid=pxyhGCHU_R03BE0jWdtewQ&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQVh5lCOoJP86PsBOMA3ZqMA_KcKcGiV-LFkA2iNeWnyzQ&oe=6B31C554"
           ],
           "handle": "sebas_rock_bar",
           "raw": {
             "ownerUsername": "sebas_rock_bar",
             "type": "Video",
-            "shortCode": "DhGdUuCRrgp"
+            "shortCode": "DhQIa6CxKqx"
           },
           "analysis": {
-            "relevant": false,
-            "events": [],
-            "windowMax": "2026-12-25"
+            "relevant": true,
+            "events": [
+              {
+                "date": "2026-12-26",
+                "title": "Festa de Encerramento do Ano com Backstage, Silvermoon e Delorean",
+                "start_time": "19:00:00-03:00",
+                "confidence": "high",
+                "evidence": "Neste sábado, dia 26 de dezembro... 19h Abertura da casa"
+              }
+            ],
+            "windowMax": "2026-12-29"
           }
         }
       ]
@@ -1100,7 +1123,7 @@
       "name": "Resistência",
       "instagram": "https://www.instagram.com/resistenciarock/",
       "handle": "resistenciarock",
-      "fetchedAt": "2026-12-19T15:00:22.633Z",
+      "fetchedAt": "2026-12-23T16:29:53.651Z",
       "posts": [
         {
           "id": "DhGqTbwh2Ub",
@@ -1109,7 +1132,7 @@
           "timestamp": "2026-12-18T20:55:50.000Z",
           "permalink": "https://www.instagram.com/p/DhGqTbwh2Ub/",
           "images": [
-            "https://scontent-dfw5-1.cdninstagram.com/v/t51.71878-15/960722691_1950264462824045_4318091259280637740_n.png?stp=dst-webp&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NTExNDU2NzkyMjQ0MzU0Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0dwTC0ifQ%3D%3D&_nc_ohc=Ztep1auduVIQ7kNvwHek0dL&_nc_oc=AdpJXex2yV5GdeUCLnZsCHuGc1kcLWeGNHTm0h6qpBWBEzXGx5E2rnyoZd9ETfQvI8w&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&_nc_gid=JyTXstlDQJALubhMgrwZug&_nc_ss=70789&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQU-t1TcRHR0-qdzVfRPHuiNMDXimJbwrE_kon7d4pZXiw&oe=6B2C814A"
+            "https://scontent-ord5-1.cdninstagram.com/v/t51.71878-15/960722691_1950264462824045_4318091259280637740_n.png?stp=dst-webp&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NTExNDU2NzkyMjQ0MzU0Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0dwTC0ifQ%3D%3D&_nc_ohc=PKkpGNa0weYQ7kNvwHpkvy8&_nc_oc=AdqAmKtlsfogF2N6ZqjWS4f7PixqiAszfAfMBO_CofOAL3Mbhny74V7b1kYdnHN5w-Gj5s4wbF0t2oQrCPw-Apiw&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=6CskOUjpmMLFP8X13q-UeQ&_nc_ss=70b8c&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQXrxYEP6Bl_IysDTENUUWWBHIJddL-xfgLF2a-f3C840A&oe=6B31C74A"
           ],
           "handle": "resistenciarock",
           "raw": {
@@ -1120,7 +1143,7 @@
           "analysis": {
             "relevant": false,
             "events": [],
-            "windowMax": "2026-12-25"
+            "windowMax": "2026-12-29"
           }
         },
         {
@@ -1130,7 +1153,7 @@
           "timestamp": "2026-12-16T15:09:59.000Z",
           "permalink": "https://www.instagram.com/p/DhA5I54kVP4/",
           "images": [
-            "https://scontent-ord5-2.cdninstagram.com/v/t51.71878-15/958296677_1089150120808637_8812263445515675602_n.png?stp=dst-webp&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzQ5MDczNjc1NzcxNzAyNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0dwTC0ifQ%3D%3D&_nc_ohc=82R6cBST6BEQ7kNvwHrirzF&_nc_oc=AdqW6d2SIW5y2JhaRUjOkf145xZOztLzdZxi_bhe7Z_lnL3buquyI7r6hlKyk4vnvcM&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=QkwDH1xx9N5k1UwvtE9GTg&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQWsVVo_PTYLfo0i4FWhR8UgfFWYkEt0lPJ1UDpA_d1QtA&oe=6B2C7F87"
+            "https://scontent-lga3-3.cdninstagram.com/v/t51.71878-15/958296677_1089150120808637_8812263445515675602_n.png?stp=dst-webp&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzQ5MDczNjc1NzcxNzAyNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0dwTC0ifQ%3D%3D&_nc_ohc=MdqjyPgHwW4Q7kNvwEkX4q7&_nc_oc=AdqYn5vf2LQCo6hLqLgjkTYkvHYPWSWX4ltt4ZemV_9_jq9SWI64EHww9LAY0EPGwf0&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=mMYpflv6k13A6yAvudiqWg&_nc_ss=70b8c&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXvkE08JkOLP5Nyab9XEiWrbK0CKLH-hMhsHg4J6yhlDg&oe=6B31C587"
           ],
           "handle": "resistenciarock",
           "raw": {
@@ -1139,30 +1162,38 @@
             "shortCode": "DhA5I54kVP4"
           },
           "analysis": {
-            "relevant": false,
-            "events": [],
-            "windowMax": "2026-12-25"
+            "relevant": true,
+            "events": [
+              {
+                "date": "2026-12-23",
+                "title": "Rodízio de Petiscos",
+                "start_time": null,
+                "confidence": "high",
+                "evidence": "A última quarta-feira do ano"
+              }
+            ],
+            "windowMax": "2026-12-29"
           }
         },
         {
-          "id": "Dg-UUxkRSJ0",
-          "caption": "<�=% � HOJE! A �LTIMA TER�A-FEIRA DO ANO NO RESIST�NCIA ROCK BAR! <{>\u0018\n\nE vamos fechar o ano do jeito que a gente gosta: muito rock'n'roll, petiscos deliciosos, cerveja gelada e aquela galera especial!\n\n=% ROD�ZIO DE PETISCOS \u0013 R$ 44,90 por pessoa!\n\n<� PROMO��O ESPECIAL DE TER�A-FEIRA!\n=e A partir de 4 pessoas pedindo rod�zio, cada um paga apenas R$ 35,90!\n\n<z PROMO DO CHOPE: 2 por R$ 16,00, das 18h �s 22h!\n\n<y 10% DE DESCONTO nas caipirinhas e coquet�is!\n\n=� � a �ltima ter�a do ano! N�o deixe para depois aquele encontro com os amigos, a fam�lia ou a turma do trabalho. Vamos brindar juntos e encerrar o ano em grande estilo!\n\n=� Resist�ncia RockBar\nAvenida da Integra��o, n� 935 \u0013 Bairro Alto.\n\n=� Reservas pelo WhatsApp: (41) 99997-6778\n\u000e\u000f Telefone fixo: (41) 3367-5448\n\nRESIST�NCIA ROCK BAR \u0013 ONDE O ROCK E A BOA COMIDA SE ENCONTRAM! >\u0018=%\n\n#ResistenciaRockBar #UltimaTercaDoAno #RockAndRoll #RodizioDePetiscos #Ter�aRock",
+          "id": "DhIsDrzBZ5-",
+          "caption": "🤘🔥 SÁBADO É DIA DE FECHAR O ANO COM MUITOS CLÁSSICOS DO ROCK NACIONAL E INTERNACIONAL! 🔥🤘\n\nChegou o último sábado do ano! E nada melhor do que se despedir de 2026 em grande estilo, com muita música boa, energia lá em cima, cerveja gelada e aquela galera que faz a diferença! 🍻🎸 \n\n🎤 BANDA RÁDIO FLY trazendo muito som para fazer dessa noite uma despedida inesquecível!\n@bandaradiofly\n🎟️ Entrada: R$ 15,00\n🍺 Chegando até às 21h, ganha 1 chope!\n🚗 Estacionamento: R$ 15,00.\n\n📍 Avenida da Integração, 935 – Bairro Alto.\n\n📲 Reservas pelo WhatsApp: (41) 99997-6778.\n\nFIXO:3367-5448\n\nÚltimo sábado do ano. Última chance de fazer história em 2026. Vem pro Resistência! 🔥🍻",
           "mediaType": "Image",
-          "timestamp": "2026-12-15T15:09:52.000Z",
-          "permalink": "https://www.instagram.com/p/Dg-UUxkRSJ0/",
+          "timestamp": "2026-12-19T15:49:39.000Z",
+          "permalink": "https://www.instagram.com/p/DhIsDrzBZ5-/",
           "images": [
-            "https://instagram.fsan1-2.fna.fbcdn.net/v/t51.71878-15/958340362_3442715002603224_6146475774224875741_n.png?stp=dst-webp&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA1Mjc2NjEwMzIyMTY0MTg0NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0dwTC0ifQ%3D%3D&_nc_ohc=0ojOfLdWjsMQ7kNvwGfQ17g&_nc_oc=AdpWiKLAoN9SGsip19Y5P7SXFUDPL1h8gzeWnkKhV8spElfcj5FXTH8lPP2OeD_YoZs&_nc_zt=23&_nc_ht=instagram.fsan1-2.fna&_nc_gid=C3homILFBIXK1CSI6_PO0Q&_nc_ss=70b8c&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQVC_cuq4GMD0wk_aFljjcMvH5VgPH1WaNaUPf_9ItjFFQ&oe=6B2C53EE"
+            "https://scontent-ord5-2.cdninstagram.com/v/t51.71878-15/956295624_1711641817098501_6014683694121178148_n.png?stp=dst-webp&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NTY4NTIzMTY3ODk1NTEzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0dwTC0ifQ%3D%3D&_nc_ohc=4G6DNRSI0PcQ7kNvwFw-pBl&_nc_oc=Adp0CfvKwjWkVwlsbs83gkki97gVtuzC8YpW2AH6XGPwioaI_7N87TObTgsBdclmgAg&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=Wn4xTp7bkfTPv-EM-FGZdg&_nc_ss=70b8c&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQWsQ-uoDJesa8Pnx4jjQB7nTDg1LOgJOKtZ3rAxp4A6Pg&oe=6B31D1FC"
           ],
           "handle": "resistenciarock",
           "raw": {
             "ownerUsername": "resistenciarock",
             "type": "Image",
-            "shortCode": "Dg-UUxkRSJ0"
+            "shortCode": "DhIsDrzBZ5-"
           },
           "analysis": {
             "relevant": false,
             "events": [],
-            "windowMax": "2026-12-25"
+            "windowMax": "2026-12-29"
           }
         }
       ]
@@ -1217,63 +1248,48 @@
       "name": "Armazém Garage",
       "instagram": "https://www.instagram.com/armazemgaragem/",
       "handle": "armazemgaragem",
-      "fetchedAt": "2026-12-19T15:00:51.697Z",
+      "fetchedAt": "2026-12-23T16:30:31.843Z",
       "posts": [
         {
-          "id": "DhGoQWQu8vK",
-          "caption": "🎅🏻🎸 O NATAL MAIS ROCK’N’ROLL DA CIDADE É NO GARAGEM!\n\nPrepare-se para um final de semana espetacular, celebrando o Natal do nosso jeito: muita música boa, carros antigos, motocicletas, amigos e aquela atmosfera que só o Armazém Garagem proporciona!\n\n🔥 Sábado, 19/12 – Rockabilly Party\n🤠 Domingo, 20/12 – Garagem Texas Truck\n\n🎸 Shows ao vivo\n💃 Desfile das Pin-ups do Garagem\n🎙️ Elvis Cover\n🎅🏻 Presença do Papai Noel\n🥩 Costela fogo de chão\n🍻 Cerveja gelada e muita diversão!\n\nReúna a família, convide os amigos e venha celebrar conosco mais um Natal inesquecível!\n\n📍 Armazém Garagem\n⏰ Abertura da casa às 11h, nos dois dias.\n\nO espírito natalino também tem cheiro de gasolina, ronco de motor e uma boa dose de Rock’n’Roll! 🎄🔥\n\n#ArmazémGaragem #NatalNoGaragem #Rockabilly #CountryMusic #KustomKulture RocknRoll",
-          "mediaType": "Video",
-          "timestamp": "2026-12-18T20:39:25.000Z",
-          "permalink": "https://www.instagram.com/p/DhGoQWQu8vK/",
+          "id": "DhQ1aKXOHAL",
+          "caption": "Aviso importante! \n\nO Armazém Garagem Bar fará uma pausa e nosso último dia de atendimento será 20/12. Retornamos no dia 08/01, com as energias renovadas e prontos para receber vocês novamente! 🍻\n\nAgradecemos a parceria e desejamos a todos boas festas! 🥂🎄\n\n📍 Rodovia Curitiba - Ponta Grossa Br-277, 2630 - Santo Inácio\n📞 Mais informações: 41 99133-4414\n\n#armazemgaragembar #rockbar #carrosantigos #recesso",
+          "mediaType": "Image",
+          "timestamp": "2026-12-22T19:45:18.000Z",
+          "permalink": "https://www.instagram.com/p/DhQ1aKXOHAL/",
           "images": [
-            "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/958374817_18655700971024452_948798962468538470_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NTEwNTU1OTc2ODg0NTI1ODE4NjU1NzAwOTY4MDI0NDUy.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=V9VnI9IsBLcQ7kNvwFBhvG8&_nc_oc=AdrWAdSDQZeTE6Rq85YSoD1gYfQusxx4f_gDxJpYz-yZ1lcTOOt54Ez7OtEm12eWZcU&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=rXuGdqXDg2JPmIpmBV64-A&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQWJg3gFgaYoyae6lxwhiGQXim1Ay3S0qvk4KXEfnzNXbA&oe=6B2C7ACE"
+            "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/958174774_18657436972024452_2941989553002999696_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA1Nzk3ODE1ODU1OTI5MzQ1MQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ08ifQ%3D%3D&_nc_ohc=_BGNOKtVtc8Q7kNvwFIsRF1&_nc_oc=Adpr_IOf9ca9qrRU2tGw8qtee_ReN8j00YgiUwWoZNd7pQDtQclrjpWV_nMM0sHtCHrfmWBh16Swe69YYBYSI8X3&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=1XSSRtzrSwVYstYAkD7afQ&_nc_ss=70789&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQXnvCYaEbC4n_ww5ZWgUTF_eK1bRm2XbYGpcQtnOyYzQw&oe=6B31AF4D"
           ],
           "handle": "armazemgaragem",
           "raw": {
             "ownerUsername": "armazemgaragem",
-            "type": "Video",
-            "shortCode": "DhGoQWQu8vK"
-          },
-          "analysis": {
-            "relevant": true,
-            "events": [
-              {
-                "date": "2026-12-19",
-                "title": "Rockabilly Party",
-                "start_time": "11:00:00.000Z",
-                "confidence": "high",
-                "evidence": "Sábado, 19/12 – Rockabilly Party"
-              },
-              {
-                "date": "2026-12-20",
-                "title": "Garagem Texas Truck",
-                "start_time": "11:00:00.000Z",
-                "confidence": "high",
-                "evidence": "Domingo, 20/12 – Garagem Texas Truck"
-              }
-            ],
-            "windowMax": "2026-12-25"
-          }
-        },
-        {
-          "id": "DhIIkwPO7jV",
-          "caption": "Garagem natalino tá começando venha almoçar com a gente",
-          "mediaType": "Video",
-          "timestamp": "2026-12-19T10:41:18.000Z",
-          "permalink": "https://www.instagram.com/p/DhIIkwPO7jV/",
-          "images": [
-            "https://scontent-bos5-1.cdninstagram.com/v/t51.82787-15/958859048_18655972834024452_2540592964497910615_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NTUyOTE3NDUxNTU2MjcwOTE4NjU1OTcyODMxMDI0NDUy.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=ZvolAp1kn08Q7kNvwG4_ZI1&_nc_oc=Adq31hx7i7cNWOlPzqjI9z5gLesiibAMpFDQ8LN9jVIPk_6OyW5xAIvKJKbM5zoKhz0&_nc_zt=23&_nc_ht=scontent-bos5-1.cdninstagram.com&_nc_gid=PvHC2f8VWEJ_NXa1_MEzOg&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQXX3giG9ATWthUwsuFMAvdrZEb2Vc4kFvhyNvUdEzezPA&oe=6B2C8674"
-          ],
-          "handle": "armazemgaragem",
-          "raw": {
-            "ownerUsername": "armazemgaragem",
-            "type": "Video",
-            "shortCode": "DhIIkwPO7jV"
+            "type": "Image",
+            "shortCode": "DhQ1aKXOHAL"
           },
           "analysis": {
             "relevant": false,
             "events": [],
-            "windowMax": "2026-12-25"
+            "windowMax": "2026-12-29"
+          }
+        },
+        {
+          "id": "DhL9YWADhE5",
+          "caption": "O bom velhinho 🎅",
+          "mediaType": "Video",
+          "timestamp": "2026-12-20T22:18:52.000Z",
+          "permalink": "https://www.instagram.com/p/DhL9YWADhE5/",
+          "images": [
+            "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/958781299_18656562700024452_4906550345915942145_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NjYwNTg0MzEwNTEyNDY2NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMy4hQWJDUXQ3a0hYb1cifQ%3D%3D&_nc_ohc=p6r5VYqz6SYQ7kNvwGru3yi&_nc_oc=Adosum-HtcIZzQOEdStCtXhWgTfm6umaMjHIbaoebFAF8cYhecNl_GU6Pa1wVpixvvc&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=9vXbWN5J6UC88zJiJQp4YA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUEJQQAAAA&oh=00_AQVuPIdrvVIWvr2A7o2yijQ6G2TzfZ9OT1locoyFNY55dQ&oe=6B31D4ED"
+          ],
+          "handle": "armazemgaragem",
+          "raw": {
+            "ownerUsername": "armazemgaragem",
+            "type": "Video",
+            "shortCode": "DhL9YWADhE5"
+          },
+          "analysis": {
+            "relevant": false,
+            "events": [],
+            "windowMax": "2026-12-29"
           }
         }
       ]
@@ -1355,7 +1371,7 @@
       "name": "Animals Pub",
       "instagram": "https://www.instagram.com/theanimalspub/",
       "handle": "theanimalspub",
-      "fetchedAt": "2026-12-19T15:01:03.985Z",
+      "fetchedAt": "2026-12-23T16:30:43.860Z",
       "posts": [
         {
           "id": "https://www.instagram.com/theanimalspub/",
@@ -1373,7 +1389,7 @@
           "analysis": {
             "relevant": false,
             "events": [],
-            "windowMax": "2026-12-25"
+            "windowMax": "2026-12-29"
           }
         }
       ]
@@ -1391,7 +1407,7 @@
       "name": "Olds Pub",
       "instagram": "https://www.instagram.com/oldspuboficial/",
       "handle": "oldspuboficial",
-      "fetchedAt": "2026-12-19T15:01:24.445Z",
+      "fetchedAt": "2026-12-23T16:31:12.388Z",
       "posts": [
         {
           "id": "DeS3VPWpyhd",
@@ -1400,7 +1416,7 @@
           "timestamp": "2026-10-10T01:06:26.000Z",
           "permalink": "https://www.instagram.com/p/DeS3VPWpyhd/",
           "images": [
-            "https://scontent-msp1-1.cdninstagram.com/v/t51.82787-15/841436837_18074546426738686_5426524843055198123_n.webp?_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDAwNDUwNjM3MDgzOTA5NTM4OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXZrcnNSTC0ifQ%3D%3D&_nc_ohc=POAbkB3PAC4Q7kNvwEDA3oY&_nc_oc=AdoHP_THkklAkuU0f9ZFZZbnru2ud3bdXKzyjvBqNtDsT5tLMq4ax_qvvp_4QYPrtP4&_nc_zt=23&_nc_ht=scontent-msp1-1.cdninstagram.com&_nc_gid=eRBDsCEEAhcpkOdmaSF1RQ&_nc_ss=70b8c&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQUMUHjqA3xoy9HwwD9YP3Ni2pas5isiRBEgPauMEABFow&oe=6B2C60D7"
+            "https://scontent-den2-1.cdninstagram.com/v/t51.82787-15/841436837_18074546426738686_5426524843055198123_n.webp?_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDAwNDUwNjM3MDgzOTA5NTM4OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXZrcnNSTC0ifQ%3D%3D&_nc_ohc=HvVSo9yNLloQ7kNvwFtggWA&_nc_oc=AdrX3ezNQPm1IWeWNhGMHnRhhGs4Lp7JUjKUhDOLRJcuwslcMlKO6AnuwDQ-_vgkCRJENa5-zCnbG8yLnS22oGTk&_nc_zt=23&_nc_ht=scontent-den2-1.cdninstagram.com&_nc_gid=0FMmG_HIN5fRSW08DUgFtw&_nc_ss=70789&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQVTxO_hL33xWq2cqikj5W4BpMb2RqaDzqfqOS7N22Cdfg&oe=6B31DF17"
           ],
           "handle": "oldspuboficial",
           "raw": {
@@ -1411,7 +1427,7 @@
           "analysis": {
             "relevant": false,
             "events": [],
-            "windowMax": "2026-12-25"
+            "windowMax": "2026-12-29"
           }
         }
       ]
@@ -1419,38 +1435,20 @@
   },
   "errors": [
     {
-      "handle": "wearebastardspub",
-      "postId": "DhNm5GHyKzN",
+      "handle": "bardamaniacs",
+      "postId": "DhJWdY0jTNt",
       "provider": "gemini",
       "message": "Gemini 503: {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}"
     },
     {
-      "handle": "hrccuritiba",
-      "postId": "DhOEmnMtijV",
+      "handle": "distrito.1340",
+      "postId": "DhSn_HUBZr3",
       "provider": "gemini",
       "message": "Gemini 503: {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}"
     },
     {
-      "handle": "barbariumpub",
-      "postId": "Dg4yc20xSdE",
-      "provider": "gemini",
-      "message": "Gemini 503: {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}"
-    },
-    {
-      "handle": "jokerspub",
-      "postId": "DhOIGYrvmpB",
-      "provider": "gemini",
-      "message": "Gemini 503: {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}"
-    },
-    {
-      "handle": "bloodrockbar",
-      "postId": "DhNnHoXBFqo",
-      "provider": "gemini",
-      "message": "Gemini 503: {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}"
-    },
-    {
-      "handle": "oldjackgaragebar",
-      "postId": "DhGze46NATY",
+      "handle": "sebas_rock_bar",
+      "postId": "DhQJ_zixwGA",
       "provider": "gemini",
       "message": "Gemini 503: {\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}"
     }
