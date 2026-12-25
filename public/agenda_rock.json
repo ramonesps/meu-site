@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T16:31:12.437Z",
-  "week_start": "2026-12-23",
+  "updated_at": "2026-12-25T16:28:33.525Z",
+  "week_start": "2026-12-25",
   "model": "gemini-2.5-flash",
   "venues": [
     {
@@ -8,7 +8,15 @@
       "ig": "https://www.instagram.com/wearebastardspub/",
       "bairro": "Água Verde",
       "cat": "Gourmet",
-      "events": {}
+      "events": {
+        "2026-12-25": [
+          {
+            "name": "Feliz Natal",
+            "time": "18:00:00.000Z",
+            "description": null
+          }
+        ]
+      }
     },
     {
       "nome": "Cross Roads",
@@ -16,13 +24,6 @@
       "bairro": "Água Verde",
       "cat": "Gourmet",
       "events": {
-        "2026-12-24": [
-          {
-            "name": "Merry Rock Christmas: Candyman Club + Backstage",
-            "time": "22:00:00-03:00",
-            "description": null
-          }
-        ],
         "2026-12-25": [
           {
             "name": "Especial Bon Jovi & Guns N’ Roses",
@@ -44,7 +45,15 @@
       "ig": "https://www.instagram.com/hrccuritiba/",
       "bairro": "Batel",
       "cat": "Gourmet",
-      "events": {}
+      "events": {
+        "2026-12-26": [
+          {
+            "name": "Reabertura",
+            "time": "11:00:00-03:00",
+            "description": null
+          }
+        ]
+      }
     },
     {
       "nome": "Sheridans",
@@ -63,32 +72,6 @@
           {
             "name": "Dog Save The Christmas",
             "time": "16:00:00.000Z",
-            "description": null
-          },
-          {
-            "name": "Aberto",
-            "time": "16:00:00.000Z",
-            "description": null
-          }
-        ],
-        "2026-12-24": [
-          {
-            "name": "Fechado",
-            "time": null,
-            "description": null
-          }
-        ],
-        "2026-12-26": [
-          {
-            "name": "Aberto normalmente",
-            "time": "12:00:00.000Z",
-            "description": null
-          }
-        ],
-        "2026-12-27": [
-          {
-            "name": "Aberto normalmente",
-            "time": "12:00:00.000Z",
             "description": null
           }
         ]
@@ -123,27 +106,43 @@
       "events": {
         "2026-12-25": [
           {
-            "name": "Aberto Direto",
-            "time": null,
-            "description": null
-          },
-          {
-            "name": "Radiophonics",
-            "time": "21:00:00.000Z",
+            "name": "Abertura do Pub",
+            "time": "18:00:00-03:00",
             "description": null
           }
         ],
         "2026-12-26": [
           {
-            "name": "Aberto Direto",
-            "time": null,
+            "name": "Abertura do Pub",
+            "time": "18:00:00-03:00",
             "description": null
           }
         ],
         "2026-12-27": [
           {
-            "name": "Aberto Direto",
-            "time": null,
+            "name": "Abertura do Pub",
+            "time": "18:00:00-03:00",
+            "description": null
+          }
+        ],
+        "2026-12-28": [
+          {
+            "name": "Abertura do Pub",
+            "time": "18:00:00-03:00",
+            "description": null
+          }
+        ],
+        "2026-12-29": [
+          {
+            "name": "Abertura do Pub",
+            "time": "18:00:00-03:00",
+            "description": null
+          }
+        ],
+        "2026-12-30": [
+          {
+            "name": "Abertura do Pub",
+            "time": "18:00:00-03:00",
             "description": null
           }
         ]
@@ -169,7 +168,22 @@
       "ig": "https://www.instagram.com/jokerspub/",
       "bairro": "Centro",
       "cat": "Gourmet",
-      "events": {}
+      "events": {
+        "2026-12-25": [
+          {
+            "name": "Fechado - Natal",
+            "time": null,
+            "description": null
+          }
+        ],
+        "2026-12-30": [
+          {
+            "name": "Feijoada",
+            "time": null,
+            "description": null
+          }
+        ]
+      }
     },
     {
       "nome": "Tork n' Roll",
@@ -199,16 +213,9 @@
       "bairro": "São Francisco",
       "cat": "Palco e Show",
       "events": {
-        "2026-12-26": [
+        "2026-12-31": [
           {
-            "name": "Dirty Jack (AC/DC Cover) e Iron Clan",
-            "time": "21:30:00-03:00",
-            "description": null
-          }
-        ],
-        "2026-12-25": [
-          {
-            "name": "Double Deck - Dark Christmas",
+            "name": "Reveillon Rock Party 2027",
             "time": "22:00:00.000Z",
             "description": null
           }
@@ -240,44 +247,36 @@
       "ig": "https://www.instagram.com/belvederecasadecultura/",
       "bairro": "São Francisco",
       "cat": "Palco e Show",
-      "events": {}
+      "events": {
+        "2026-12-25": [
+          {
+            "name": "Open Karaokê",
+            "time": "19:00:00-03:00",
+            "description": null
+          }
+        ],
+        "2026-12-26": [
+          {
+            "name": "Palco Aberto e Churrasco",
+            "time": null,
+            "description": null
+          }
+        ]
+      }
     },
     {
       "nome": "Resistência",
       "ig": "https://www.instagram.com/resistenciarock/",
       "bairro": "Bairro Alto",
       "cat": "Raiz",
-      "events": {
-        "2026-12-23": [
-          {
-            "name": "Rodízio de Petiscos",
-            "time": null,
-            "description": null
-          }
-        ]
-      }
+      "events": {}
     },
     {
       "nome": "Clay Highway",
       "ig": "https://www.instagram.com/clayhighway/",
       "bairro": "Capão Raso",
       "cat": "Raiz",
-      "events": {
-        "2026-12-26": [
-          {
-            "name": "After Christmas Flashbacks",
-            "time": null,
-            "description": null
-          }
-        ],
-        "2026-12-27": [
-          {
-            "name": "Banda Geração Coca Cola",
-            "time": "20:30:00-03:00",
-            "description": null
-          }
-        ]
-      }
+      "events": {}
     },
     {
       "nome": "Armazém Garage",
@@ -291,7 +290,22 @@
       "ig": "https://www.instagram.com/oldjackgaragebar/",
       "bairro": "Novo Mundo",
       "cat": "Raiz",
-      "events": {}
+      "events": {
+        "2026-12-26": [
+          {
+            "name": "Amplitude Rock",
+            "time": "20:30:00.000Z",
+            "description": null
+          }
+        ],
+        "2026-12-27": [
+          {
+            "name": "Radio Waves",
+            "time": "18:30:00.000Z",
+            "description": null
+          }
+        ]
+      }
     },
     {
       "nome": "Animals Pub",
